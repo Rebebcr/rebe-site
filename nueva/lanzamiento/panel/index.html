@@ -52,6 +52,7 @@ input,select,textarea{border:1.5px solid rgba(13,34,64,.2);border-radius:10px;pa
 .chip.Pendiente{background:var(--ambar-cl);color:var(--ambar)}
 .chip.Pagado{background:var(--verde-cl);color:var(--verde)}
 .chip.No{background:var(--rojo-cl);color:var(--rojo)}
+.chip.Cort{background:#EFE6FA;color:#5B3A8C}
 .controles{display:grid;gap:10px}
 @media(min-width:820px){.controles{grid-template-columns:180px 1fr}}
 .botones{display:flex;flex-wrap:wrap;gap:6px}
@@ -100,7 +101,7 @@ input,select,textarea{border:1.5px solid rgba(13,34,64,.2);border-radius:10px;pa
     <div class="herr">
       <input id="buscar" placeholder="Buscar por nombre, invitado o teléfono…">
       <select id="filtro">
-        <option value="">Todas</option><option>Pendiente</option><option>Pagado</option><option>No asiste</option>
+        <option value="">Todas</option><option>Pendiente</option><option>Pagado</option><option>Cortesía</option><option>No asiste</option>
         <option value="dentro">Ya ingresaron</option><option value="fuera">Aún no ingresan</option>
       </select>
       <button class="btn sec" id="btnAgregar">+ Agregar reserva</button>
@@ -115,10 +116,10 @@ input,select,textarea{border:1.5px solid rgba(13,34,64,.2);border-radius:10px;pa
   <form class="caja" id="formAgregar">
     <h3>Agregar reserva</h3>
     <label>Nombre y apellidos<input id="aNombre" required></label>
-    <label>WhatsApp<input id="aTel" inputmode="tel" required></label>
+    <label>WhatsApp<input id="aTel" inputmode="tel" placeholder="(no hace falta en cortesía)"></label>
     <label>Correo (opcional)<input id="aCorreo" type="email"></label>
     <label>Invitado (opcional)<input id="aInv"></label>
-    <label>Pago<select id="aPago"><option>Pendiente</option><option>Pagado</option></select></label>
+    <label>Pago<select id="aPago"><option>Pendiente</option><option>Pagado</option><option>Cortesía</option></select></label>
     <label>Nota<textarea id="aNota" class="nota"></textarea></label>
     <p id="aErr" style="color:var(--rojo);font-size:14px" hidden></p>
     <div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" class="btn sec" id="aCancelar">Cancelar</button><button class="btn" type="submit">Guardar</button></div>
@@ -145,7 +146,8 @@ function api(datos) {
   return fetch(EVENTO.endpoint, { method: 'POST', body: new URLSearchParams({ data: JSON.stringify(Object.assign({ clave: CLAVE }, datos)) }) }).then(r => r.json());
 }
 function toast(t) { const e = $('toast'); e.textContent = t; e.classList.add('ver'); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove('ver'), 2200); }
-const fmtTel = (t) => t.slice(0, 4) + '-' + t.slice(4);
+const esCort = (t) => /^CORT/i.test(t || '');
+const fmtTel = (t) => esCort(t) ? 'Invitación especial' : t.slice(0, 4) + '-' + t.slice(4);
 const hora = (iso) => iso ? new Date(iso).toLocaleTimeString('es-CR', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Costa_Rica' }) : '';
 const dia = (iso) => iso ? new Date(iso).toLocaleDateString('es-CR', { day: 'numeric', month: 'short', timeZone: 'America/Costa_Rica' }) : '';
 const primerNombre = (n) => (n || '').trim().split(/\s+/)[0];
@@ -176,7 +178,7 @@ function cifras() {
   $('cifras').innerHTML = vista === 'puerta'
     ? c('Esperados', r.personas) + c('Ya ingresaron', r.ingresaron, 'oro') + c('Faltan', Math.max(0, r.personas - r.ingresaron)) + c('Sin pagar', r.pendientes)
     : c('Personas', r.personas + ' / ' + r.cupo, '', '<div class="barra"><i style="width:' + p + '%"></i></div>') + c('Quedan', r.quedan, 'oro') + c('Reservas', r.reservas) +
-      c('Pagadas', r.pagados + ' pers.') + c('Pendientes', r.pendientes + ' pers.') + c('Cobrado', '$' + r.cobrado) + c('Por cobrar', '$' + r.por_cobrar);
+      c('Pagadas', r.pagados + ' pers.') + c('Cortesía', (r.cortesias || 0) + ' pers.') + c('Pendientes', r.pendientes + ' pers.') + c('Cobrado', '$' + r.cobrado) + c('Por cobrar', '$' + r.por_cobrar);
 }
 
 const HOY = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Costa_Rica' });
@@ -213,21 +215,22 @@ function el(tag, props, hijos) {
 }
 
 function tarjetaReserva(f) {
-  const chipCl = f.pago === 'No asiste' ? 'No' : f.pago;
+  const chipCl = f.pago === 'No asiste' ? 'No' : (f.pago === 'Cortesía' ? 'Cort' : f.pago);
   const t = el('div', { className: 'tarjeta' });
   const nom = el('div', { className: 'nombre' }, ['#' + f.id + ' · ' + f.nombre]);
   if (f.invitado) nom.append(el('small', {}, [' + ' + f.invitado]));
   t.append(el('div', { className: 'fila1' }, [nom, el('span', { className: 'chip ' + chipCl }, [f.pago])]));
-  t.append(el('div', { className: 'meta' }, ['📲 ' + fmtTel(f.telefono), f.personas + (f.personas === 1 ? ' persona' : ' personas') + ' · $' + f.personas * EVENTO.precio,
+  t.append(el('div', { className: 'meta' }, ['📲 ' + fmtTel(f.telefono), f.personas + (f.personas === 1 ? ' persona' : ' personas') + ' · ' + (f.pago === 'Cortesía' || esCort(f.telefono) ? 'cortesía' : '$' + f.personas * EVENTO.precio),
     f.correo ? '✉️ ' + f.correo : '', 'Reservó el ' + dia(f.fecha) + (f.origen !== 'Web' ? ' · ' + f.origen : '')].filter(Boolean).map(x => el('span', {}, [x]))));
   const sel = el('select', {});
-  ['Pendiente', 'Pagado', 'No asiste'].forEach(o => sel.append(el('option', { value: o, textContent: o, selected: o === f.pago })));
+  ['Pendiente', 'Pagado', 'Cortesía', 'No asiste'].forEach(o => sel.append(el('option', { value: o, textContent: o, selected: o === f.pago })));
   sel.addEventListener('change', () => guardar(f, { pago: sel.value }, 'Pago: ' + sel.value));
   const nota = el('textarea', { className: 'nota', placeholder: 'Notas de seguimiento (quién lo atiende, cómo pagó…)', value: f.nota });
   nota.addEventListener('change', () => guardar(f, { nota: nota.value }, 'Nota guardada'));
   t.append(el('div', { className: 'controles' }, [sel, nota]));
   const bots = el('div', { className: 'botones' });
   Object.keys(ETQ).forEach(k => {
+    if (esCort(f.telefono)) return;
     if (k === 'pago' && f.pago !== 'Pendiente') return;
     const hecho = f.envios && f.envios[k];
     const b = el('a', { className: 'btn chico wa' + (hecho ? ' hecho' : (RECORD[k] === HOY ? ' hoy' : '')), target: '_blank', rel: 'noopener',
@@ -253,7 +256,7 @@ function botonEntrada(f, campo, quien) {
 function tarjetaPuerta(f) {
   const t = el('div', { className: 'tarjeta' });
   const linea1 = el('div', { className: 'entrada' }, [el('div', {}, [el('div', { className: 'nombre' }, [f.nombre]),
-    el('div', { className: 'meta' }, [el('span', {}, ['#' + f.id + ' · ' + fmtTel(f.telefono)]), f.pago !== 'Pagado' ? el('span', { className: 'alerta' }, ['⚠ ' + f.pago]) : el('span', {}, ['Pagado'])])]),
+    el('div', { className: 'meta' }, [el('span', {}, ['#' + f.id + ' · ' + fmtTel(f.telefono)]), (f.pago !== 'Pagado' && f.pago !== 'Cortesía') ? el('span', { className: 'alerta' }, ['⚠ ' + f.pago]) : el('span', {}, [f.pago])])]),
     botonEntrada(f, 'ingreso', primerNombre(f.nombre))]);
   t.append(linea1);
   if (f.invitado) t.append(el('div', { className: 'entrada' }, [el('div', {}, [el('div', { className: 'nombre' }, [f.invitado, el('small', {}, [' · invitado de ' + primerNombre(f.nombre)])])]), botonEntrada(f, 'ingreso_inv', primerNombre(f.invitado))]));

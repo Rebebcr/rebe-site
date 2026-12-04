@@ -27,13 +27,16 @@ const escapar = (s) =>
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("assets");
+  // Web nueva (lanzamiento de Bendito Desierto como portada): se copia tal cual a la raíz.
+  // La web anterior queda en /anterior/ mientras se revisa.
+  eleventyConfig.addPassthroughCopy({ nueva: "/" });
   eleventyConfig.addPassthroughCopy({ "src/styles.css": "styles.css", "src/script.js": "script.js" });
   eleventyConfig.addWatchTarget("content/");
 
   // Contenido editable desde Pages CMS (carpeta content/)
   eleventyConfig.addGlobalData("ajustes", () => leerJSON("content/ajustes.json"));
   eleventyConfig.addGlobalData("paginas", () => {
-    const paginas = [{ ...leerJSON("content/inicio.json"), slug: "", url: "/", esInicio: true }];
+    const paginas = [{ ...leerJSON("content/inicio.json"), slug: "anterior", url: "/anterior/", esInicio: true }];
     const carpeta = "content/paginas";
     if (fs.existsSync(carpeta)) {
       for (const archivo of fs.readdirSync(carpeta).filter((f) => f.endsWith(".json")).sort()) {

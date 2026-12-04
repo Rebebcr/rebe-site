@@ -1,0 +1,1340 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rebe Bustamante — Cultura organizacional y liderazgo consciente</title>
+<meta name="description" content="Rebe Bustamante ayuda a las empresas a crecer sin deshumanizarse: cultura organizacional, selección con evidencia, desarrollo de liderazgo y capacitación corporativa. Fundadora de GTI y autora de «Bendito Desierto».">
+<!-- Vista previa en rama: quitar noindex al pasar a main -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F7F5F1">
+<link rel="preload" as="image" href="img/rebe-pie.webp">
+<link rel="preload" as="image" href="img/libro-portada.webp">
+<link rel="icon" href="img/logo-rebe.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --crema:#F7F5F1; --crema-2:#EFEAE1; --arena:#F2E7D5; --arena-2:#E8D7BA;
+  --navy:#0D2240; --navy-2:#1B3358; --tinta:#2B3446; --gris:#5E6675;
+  --oro:#C9A227; --oro-vivo:#EAB33A; --oro-texto:#8A6F14; --linea:rgba(13,34,64,.12);
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:"Manrope", system-ui, sans-serif;
+  --r:22px; --gutter:clamp(16px,5vw,64px); --max:1240px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--crema);color:var(--tinta);font-family:var(--sans);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input{font:inherit}
+.serif{font-family:var(--serif);font-variant-numeric:lining-nums}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+em.oro,.oro-i{font-style:italic;color:var(--oro-texto);position:relative}
+.brillo{background:linear-gradient(100deg,var(--oro-texto) 0%,var(--oro-texto) 40%,#E9CB6B 50%,var(--oro-texto) 60%,var(--oro-texto) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:brillo 5s var(--ease) infinite}
+@keyframes brillo{0%{background-position:100% 0}60%,100%{background-position:-50% 0}}
+.etiqueta{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--oro-texto)}
+.etiqueta::before{content:"";width:28px;height:1px;background:var(--oro)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--navy);line-height:1.05;font-variant-numeric:lining-nums}
+h2{font-size:clamp(36px,6.4vw,68px);letter-spacing:-.01em}
+h3{font-size:clamp(24px,3.2vw,32px)}
+p.lead{font-size:clamp(17px,2vw,19px);color:var(--tinta);max-width:62ch}
+section{position:relative}
+.sec{padding:clamp(80px,12vw,150px) 0}
+
+/* ---------- barra demo + progreso ---------- */
+.demo-bar{position:relative;z-index:60;background:var(--navy);color:#E9DDBF;font-size:12px;letter-spacing:.06em;text-align:center;padding:7px 16px}
+.demo-bar b{color:var(--oro-vivo);font-weight:600}
+.progreso{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--oro),var(--oro-vivo));z-index:80}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
+.nav.solida{background:rgba(247,245,241,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 1px 0 var(--linea)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav .marca img{height:44px;width:auto}
+.nav ul{display:none;list-style:none;gap:30px;font-size:14px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--navy);position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--oro);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 26px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s,background .35s,color .35s;will-change:transform;white-space:nowrap}
+.btn-navy{background:var(--navy);color:var(--crema);box-shadow:0 10px 30px -12px rgba(13,34,64,.55)}
+.btn-navy:hover{background:var(--navy-2);box-shadow:0 18px 40px -14px rgba(13,34,64,.6)}
+.btn-oro{background:linear-gradient(135deg,#D9B04A,#B8901C);color:#fff;box-shadow:0 10px 30px -12px rgba(160,120,20,.7)}
+.btn-linea{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1px rgba(13,34,64,.25)}
+.btn-linea:hover{box-shadow:inset 0 0 0 1px var(--navy)}
+.btn .flecha{transition:transform .35s var(--ease)}
+.btn:hover .flecha{transform:translateX(4px)}
+.btn-chico{padding:11px 18px;font-size:13px}
+.menu-btn{display:inline-flex;width:44px;height:44px;border-radius:50%;border:1px solid var(--linea);background:transparent;align-items:center;justify-content:center;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:1.5px;background:var(--navy);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--navy);transition:transform .3s}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.nav .cta-nav{display:none}
+.panel{position:fixed;inset:0;z-index:70;background:var(--crema);display:flex;flex-direction:column;justify-content:center;padding:0 28px;clip-path:circle(0% at calc(100% - 40px) 40px);transition:clip-path .7s var(--ease);visibility:hidden}
+.panel.abierto{clip-path:circle(150% at calc(100% - 40px) 40px);visibility:visible}
+.panel a{font-family:var(--serif);font-size:40px;color:var(--navy);text-decoration:none;line-height:1.5}
+.panel .cerrar{position:absolute;top:18px;right:18px}
+@media(min-width:960px){.nav ul{display:flex}.menu-btn{display:none}.nav .cta-nav{display:inline-flex}}
+
+/* ---------- precarga ---------- */
+.precarga{position:fixed;inset:0;z-index:100;background:var(--crema);display:grid;place-items:center;transition:opacity .8s var(--ease),visibility .8s}
+.precarga img{width:min(260px,60vw);opacity:0;transform:scale(.94);animation:logoIn 1.1s var(--ease) .1s forwards}
+.precarga .hilo{position:absolute;bottom:42%;left:50%;width:0;height:1px;background:var(--oro);transform:translateX(-50%);animation:hilo 1.2s var(--ease) .3s forwards}
+@keyframes logoIn{to{opacity:1;transform:none}}
+@keyframes hilo{to{width:min(240px,50vw)}}
+body.listo .precarga{opacity:0;visibility:hidden}
+
+/* ---------- hero ---------- */
+.hero{min-height:calc(100svh - 72px);display:flex;align-items:stretch;overflow:hidden;background:
+  radial-gradient(60% 55% at 78% 40%,rgba(234,179,58,.20),transparent 70%),
+  radial-gradient(50% 40% at 10% 90%,rgba(201,162,39,.10),transparent 70%),var(--crema)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:0;width:100%;align-items:end}
+.hero-texto{padding:28px 0 0;position:relative;z-index:3}
+.hero-logo{width:min(300px,68vw);margin-bottom:22px}
+.hero-nombre{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.hero-nombre::after{content:"";flex:0 0 46px;height:1px;background:var(--oro)}
+.hero h1{font-size:clamp(42px,6vw,80px);letter-spacing:-.015em;margin-bottom:22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.2s var(--ease)}
+body.listo .hero h1 .ln>span{transform:none}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+.hero .frase{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.6vw,26px);color:var(--oro-texto);margin-bottom:30px}
+.hero .botones{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.hero-foto{position:relative;height:clamp(420px,62svh,760px);margin-top:10px;display:flex;justify-content:center;align-items:flex-end}
+.hero-foto .aro{position:absolute;left:50%;bottom:8%;width:min(92vw,560px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(circle at 50% 45%,#FBF4E4 0%,#F3E3C2 55%,#EAD3A2 100%);box-shadow:inset 0 0 0 1px rgba(201,162,39,.35)}
+.hero-foto .giro{position:absolute;left:50%;bottom:calc(8% - 22px);width:calc(min(92vw,560px) + 44px);aspect-ratio:1;transform:translateX(-50%);animation:gira 60s linear infinite}
+.hero-foto .giro svg{width:100%;height:100%}
+@keyframes gira{to{transform:translateX(-50%) rotate(360deg)}}
+.hero-foto img.persona{position:relative;z-index:2;height:100%;width:auto;object-fit:contain;object-position:bottom;filter:drop-shadow(0 30px 40px rgba(13,34,64,.18));opacity:0;transform:translateY(40px);transition:opacity 1.3s var(--ease) .25s,transform 1.6s var(--ease) .25s}
+body.listo .hero-foto img.persona{opacity:1;transform:none}
+.chip{position:absolute;z-index:3;background:rgba(255,255,255,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(201,162,39,.35);border-radius:16px;padding:10px 16px;box-shadow:0 18px 40px -20px rgba(13,34,64,.35);opacity:0;transform:translateY(16px) scale(.96);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.chip b{display:block;font-family:var(--serif);font-size:30px;line-height:1;color:var(--navy);font-weight:600;font-variant-numeric:lining-nums}
+.chip small{font-size:11.5px;color:var(--gris);letter-spacing:.02em}
+body.listo .chip{opacity:1;transform:none}
+.chip.c1{transition-delay:.9s}.chip.c2{transition-delay:1.05s}.chip.c3{transition-delay:1.2s}
+.hero-foto .chip{display:none}
+.hero-cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 8px}
+.hero-cifras .chip{position:relative;padding:10px 10px}
+.hero-cifras .chip b{font-size:26px}
+.hero-cifras .chip small{display:block;font-size:11px;line-height:1.3}
+.hero-foto img.persona{margin-left:9%;max-width:none}
+html.captura .hero{min-height:0}html.captura .precarga{display:none}html.captura *{transition:none!important}html.captura .hero-foto{height:560px}
+.nav .marca{opacity:0;transform:translateY(-6px);transition:opacity .5s,transform .5s var(--ease)}
+.nav.solida .marca,.panel.abierto~* .nav .marca{opacity:1;transform:none}
+.chip .flota{animation:flota 6s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-6px)}}
+@media(min-width:960px){
+  .hero .wrap{grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .hero-texto{padding:40px 0}
+  .hero h1{font-size:clamp(48px,4.7vw,70px)}
+  .hero-foto{height:min(86svh,820px);align-self:end;margin-top:0}
+  .hero-foto .aro{bottom:6%}
+  .hero-cifras{display:none}
+  html.captura .hero-foto{height:800px}
+  .hero-foto .chip{display:block}
+  .hero-foto img.persona{margin-left:0}
+  .chip.c1{left:-8%;bottom:30%}.chip.c2{right:-10%;top:10%}.chip.c3{right:-6%;bottom:12%}
+}
+
+/* ---------- cinta ---------- */
+.cinta{background:var(--navy);color:#EFE4C8;overflow:hidden;padding:18px 0;position:relative;z-index:4}
+.cinta .pista{display:flex;width:max-content;animation:cinta 38s linear infinite}
+.cinta span{font-family:var(--serif);font-size:clamp(20px,2.6vw,28px);font-style:italic;padding:0 26px;white-space:nowrap;display:inline-flex;align-items:center;gap:52px}
+.cinta span::after{content:"✦";font-style:normal;font-size:13px;color:var(--oro-vivo)}
+@keyframes cinta{to{transform:translateX(-50%)}}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv-d1{transition-delay:.1s}.rv-d2{transition-delay:.2s}.rv-d3{transition-delay:.3s}.rv-d4{transition-delay:.4s}
+.mascara img{clip-path:inset(100% 0 0 0);transform:scale(1.15);transition:clip-path 1.4s var(--ease),transform 2s var(--ease)}
+.mascara.in img{clip-path:inset(0 0 0 0);transform:scale(1)}
+
+/* ---------- libro ---------- */
+.libro{overflow:hidden;background:linear-gradient(180deg,var(--crema) 0%,var(--arena) 22%,#F6EEDF 70%,var(--crema) 100%)}
+.libro .dunas{position:absolute;left:0;right:0;bottom:0;height:60%;pointer-events:none;opacity:.9}
+.libro .dunas path{animation:duna 14s ease-in-out infinite alternate}
+.libro .dunas path:nth-child(2){animation-duration:18s}.libro .dunas path:nth-child(3){animation-duration:22s}
+@keyframes duna{to{transform:translateX(-6%)}}
+.polvo{position:absolute;inset:0;pointer-events:none}
+.polvo i{position:absolute;width:4px;height:4px;border-radius:50%;background:radial-gradient(circle,#F3D27A,rgba(234,179,58,0));animation:polvo linear infinite;opacity:0}
+@keyframes polvo{0%{transform:translate(0,0);opacity:0}15%{opacity:.9}100%{transform:translate(-90px,-260px);opacity:0}}
+.libro .grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;position:relative;z-index:2}
+.sello{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#F3E3B5;border-radius:999px;padding:8px 16px 8px 10px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}
+.sello .punto{width:10px;height:10px;border-radius:50%;background:var(--oro-vivo);box-shadow:0 0 0 0 rgba(234,179,58,.7);animation:late 1.8s infinite}
+@keyframes late{70%{box-shadow:0 0 0 12px rgba(234,179,58,0)}100%{box-shadow:0 0 0 0 rgba(234,179,58,0)}}
+.libro h2{font-size:clamp(54px,10vw,112px);margin-bottom:14px}
+.libro .sub{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.6vw,27px);color:var(--navy-2);margin-bottom:26px;max-width:30ch;line-height:1.3}
+.libro-escena{position:relative;display:grid;place-items:center;min-height:440px;perspective:1200px}
+.libro-escena .halo{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(234,179,58,.45),rgba(234,179,58,0) 68%);filter:blur(6px);animation:respira 6s ease-in-out infinite}
+@keyframes respira{50%{transform:scale(1.08);opacity:.8}}
+.libro-3d{position:relative;width:min(330px,70vw);transform-style:preserve-3d;transition:transform .6s var(--ease)}
+.libro-3d .flota{animation:flotaLibro 7s ease-in-out infinite}
+@keyframes flotaLibro{50%{transform:translateY(-14px) rotate(-1deg)}}
+.libro-3d img{width:100%;filter:drop-shadow(0 40px 40px rgba(60,40,10,.28))}
+.libro-3d .brilla{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(img/libro-3d.webp) center/contain no-repeat;mask:url(img/libro-3d.webp) center/contain no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 48%,transparent 60%);background-size:300% 100%;animation:brillaLibro 6s var(--ease) infinite 1.5s}
+@keyframes brillaLibro{0%{background-position:120% 0}40%,100%{background-position:-60% 0}}
+.libro .sombra-piso{position:absolute;bottom:6%;width:46%;height:22px;border-radius:50%;background:radial-gradient(rgba(60,40,10,.28),transparent 70%);animation:sombra 7s ease-in-out infinite}
+@keyframes sombra{50%{transform:scale(.88);opacity:.7}}
+.datos-libro{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:26px 0 30px}
+.datos-libro div{border-top:1px solid rgba(201,162,39,.5);padding-top:10px}
+.datos-libro b{font-family:var(--serif);font-size:34px;color:var(--navy);font-weight:600;line-height:1;display:block;font-variant-numeric:lining-nums}
+.datos-libro span{font-size:13px;color:var(--gris)}
+.ruta{margin:8px 0 34px}
+.ruta .letras{display:grid;grid-template-columns:repeat(8,minmax(0,52px));gap:6px}
+.ruta button{width:100%;height:52px;border-radius:12px;border:1px solid rgba(201,162,39,.45);background:rgba(255,255,255,.55);font-family:var(--serif);font-size:26px;font-weight:600;color:var(--navy);cursor:pointer;transition:background .3s,color .3s,transform .4s var(--ease)}
+.ruta button:hover,.ruta button.activa{background:var(--navy);color:var(--oro-vivo);transform:translateY(-4px)}
+.ruta .paso{min-height:52px;margin-top:12px;font-size:14.5px;color:var(--tinta)}
+.ruta .paso b{font-family:var(--serif);font-size:21px;color:var(--navy);font-weight:600;display:block}
+.lista-espera{background:rgba(255,255,255,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(201,162,39,.35);border-radius:var(--r);padding:clamp(22px,4vw,34px);box-shadow:0 30px 60px -36px rgba(13,34,64,.45)}
+.lista-espera[hidden]{display:none}
+.lista-espera h3{margin-bottom:6px}
+.lista-espera p{font-size:14.5px;color:var(--gris);margin-bottom:18px}
+.campo{position:relative;margin-bottom:12px}
+.campo input{width:100%;border:1px solid rgba(13,34,64,.18);background:#fff;border-radius:14px;padding:22px 16px 8px;font-size:16px;color:var(--navy);outline:none;transition:border-color .3s,box-shadow .3s}
+.campo label{position:absolute;left:16px;top:15px;font-size:15px;color:var(--gris);pointer-events:none;transition:all .25s var(--ease)}
+.campo input:focus{border-color:var(--oro);box-shadow:0 0 0 4px rgba(201,162,39,.15)}
+.campo input:focus+label,.campo input:not(:placeholder-shown)+label{top:6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--oro-texto)}
+.campo.err input{border-color:#B4432F}
+.trampa{position:absolute;left:-9999px;opacity:0}
+.lista-espera .btn{width:100%;margin-top:6px}
+.lista-espera .fino{font-size:12px;color:var(--gris);margin:12px 0 0}
+.gracias{display:none;text-align:center;padding:16px 0}
+.gracias .ok{width:62px;height:62px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:var(--navy);color:var(--oro-vivo);font-size:28px}
+.lista-espera.enviada form{display:none}.lista-espera.enviada .gracias{display:block}
+.cita-libro{margin-top:40px;text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(28px,4.4vw,48px);color:var(--navy);line-height:1.2}
+.cita-libro small{display:block;margin-top:10px;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--oro-texto)}
+@media(min-width:960px){.libro .grid{grid-template-columns:.95fr 1.05fr;gap:70px}.libro-escena{min-height:640px}.libro-3d{width:min(400px,32vw)}.datos-libro{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- lo que hace ---------- */
+.hace .cabeza{display:grid;gap:28px;margin-bottom:60px}
+.hace .cabeza h2{max-width:16ch}
+.verbos{display:grid;grid-template-columns:1fr;gap:1px;background:var(--linea);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;margin-bottom:80px}
+.verbo{background:var(--crema);padding:24px 22px;position:relative;overflow:hidden;transition:background .5s}
+.verbo::before{content:"";position:absolute;inset:auto 0 0 0;height:3px;background:linear-gradient(90deg,var(--oro),var(--oro-vivo));transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.verbo:hover{background:#fff}.verbo:hover::before{transform:scaleX(1)}
+.verbo .ico{width:46px;height:46px;margin-bottom:18px;color:var(--oro)}
+.verbo .ico path,.verbo .ico circle,.verbo .ico line,.verbo .ico polyline{stroke-dasharray:120;stroke-dashoffset:120;transition:stroke-dashoffset 1.8s var(--ease)}
+.verbo.in .ico *{stroke-dashoffset:0}
+.verbo h3{font-size:34px;margin-bottom:8px}
+.verbo p{font-size:15px;color:var(--gris)}
+@media(min-width:720px){.verbos{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1080px){.verbos{grid-template-columns:repeat(4,1fr)}.hace .cabeza{grid-template-columns:1.1fr .9fr;align-items:end}}
+.bio{display:grid;grid-template-columns:1fr;gap:44px;align-items:center;margin-bottom:90px}
+.bio-foto{position:relative;border-radius:calc(var(--r) + 6px);overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(13,34,64,.5)}
+.bio-foto img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.bio-foto .marco{position:absolute;inset:14px;border:1px solid rgba(255,255,255,.65);border-radius:var(--r);pointer-events:none}
+.bio-texto p{margin-bottom:16px}
+.bio-texto .cita{font-family:var(--serif);font-style:italic;font-size:clamp(24px,3vw,30px);line-height:1.25;color:var(--navy);border-left:2px solid var(--oro);padding-left:20px;margin:28px 0}
+@media(min-width:960px){.bio{grid-template-columns:.8fr 1.2fr;gap:80px}}
+.construyo h3.titulo{font-size:clamp(30px,4.4vw,46px);margin:10px 0 30px}
+.empresas-eco{display:grid;grid-template-columns:1fr;gap:20px}
+.eco{position:relative;border-radius:var(--r);background:#fff;border:1px solid var(--linea);padding:clamp(24px,4vw,40px);overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s;display:flex;flex-direction:column}
+.eco:hover{transform:translateY(-6px);box-shadow:0 40px 70px -40px rgba(13,34,64,.45)}
+.eco::after{content:"";position:absolute;right:-30%;top:-40%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(234,179,58,.16),transparent 70%);transition:transform 1s var(--ease)}
+.eco:hover::after{transform:scale(1.3)}
+.eco .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:24px}
+.eco .top img{height:58px;width:auto}
+.eco .rol{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:var(--arena);border-radius:999px;padding:7px 12px;white-space:nowrap}
+.eco h4{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--navy);line-height:1.1;margin-bottom:10px}
+.eco p{font-size:15.5px;color:var(--tinta);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips span{font-size:13px;border:1px solid var(--linea);border-radius:999px;padding:6px 12px;color:var(--navy);background:var(--crema)}
+.eco .enlace{margin-top:auto;display:inline-flex;gap:8px;align-items:center;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--oro);align-self:flex-start;padding-bottom:3px}
+.eco .enlace:hover .flecha{transform:translateX(4px)}
+.eco .enlace .flecha{transition:transform .35s var(--ease)}
+@media(min-width:960px){.empresas-eco{grid-template-columns:1fr 1fr}}
+
+/* ---------- empresas (navy) ---------- */
+.banda{background:var(--navy);color:#E7E2D6;overflow:hidden}
+.banda h2{color:#fff}
+.banda .etiqueta{color:var(--oro-vivo)}
+.banda .luz{position:absolute;width:70vw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(234,179,58,.18),transparent 65%);top:-30%;left:-20%;animation:pasea 18s ease-in-out infinite alternate;pointer-events:none}
+@keyframes pasea{to{transform:translate(60vw,30%)}}
+.sectores{display:grid;grid-template-columns:1fr;gap:18px;margin:50px 0 70px}
+.sector{border:1px solid rgba(233,203,107,.28);border-radius:var(--r);padding:30px;background:rgba(255,255,255,.03);transition:background .5s,border-color .5s}
+.sector:hover{background:rgba(255,255,255,.06);border-color:rgba(233,203,107,.6)}
+.sector .num{font-family:var(--sans);font-weight:600;letter-spacing:.2em;color:var(--oro-vivo);font-size:13px}
+.sector h3{color:#fff;font-size:34px;margin:6px 0 10px}
+.sector p{color:#C9CFDA;font-size:15.5px}
+@media(min-width:900px){.sectores{grid-template-columns:1fr 1fr}}
+.cifras{display:grid;grid-template-columns:repeat(2,1fr);gap:30px 18px;margin-bottom:70px}
+.cifra b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(56px,9vw,104px);line-height:.95;color:#fff;font-variant-numeric:lining-nums}
+.cifra b sup{font-size:.45em;color:var(--oro-vivo);vertical-align:top;margin-left:2px}
+.cifra>span{display:block;font-size:14px;color:#C9CFDA;max-width:22ch;border-top:1px solid rgba(233,203,107,.35);padding-top:10px;margin-top:10px}
+@media(min-width:900px){.cifras{grid-template-columns:repeat(4,1fr)}}
+.logos-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px;margin-bottom:22px}
+.logos-head p{color:#C9CFDA;font-size:15px;max-width:60ch}
+.logos{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.logos .pista{display:flex;gap:16px;width:max-content;animation:cinta 40s linear infinite}
+.logo-slot{width:190px;height:96px;border:1.5px dashed rgba(233,203,107,.45);border-radius:16px;display:grid;place-items:center;text-align:center;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(233,203,107,.85);padding:10px}
+.nota-demo{display:inline-flex;gap:8px;align-items:center;margin-top:16px;font-size:12.5px;color:#0D2240;background:var(--oro-vivo);border-radius:8px;padding:6px 10px;font-weight:600}
+.alcance{margin-top:60px;display:grid;gap:14px;font-family:var(--serif);font-size:clamp(22px,3vw,30px);color:#fff;line-height:1.3}
+.alcance em{color:var(--oro-vivo)}
+
+/* ---------- programas ---------- */
+.prog-cabeza{display:grid;gap:24px;margin-bottom:40px}
+@media(min-width:960px){.prog-cabeza{grid-template-columns:1.2fr .8fr;align-items:end}}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.filtros button{border:1px solid var(--linea);background:transparent;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;color:var(--navy);cursor:pointer;transition:all .35s var(--ease)}
+.filtros button.activo{background:var(--navy);color:var(--crema);border-color:var(--navy)}
+.programas{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:760px){.programas{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.programas{grid-template-columns:repeat(3,1fr)}}
+.prog{position:relative;border-radius:var(--r);background:#fff;border:1px solid var(--linea);overflow:hidden;display:flex;flex-direction:column;transition:transform .6s var(--ease),box-shadow .6s,opacity .45s,filter .45s}
+.prog:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(13,34,64,.5)}
+.prog.fuera{opacity:.18;filter:grayscale(1);transform:scale(.97);pointer-events:none}
+.prog .foto{aspect-ratio:16/10;overflow:hidden;position:relative}
+.prog .foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.prog:hover .foto img{transform:scale(1.07)}
+.prog .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(13,34,64,.55))}
+.prog .tipo{position:absolute;left:16px;bottom:14px;z-index:2;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#fff}
+.prog .n{position:absolute;right:16px;top:12px;z-index:2;font-family:var(--serif);font-style:italic;font-size:30px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.3)}
+.prog .cuerpo{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.prog h3{font-size:29px;margin-bottom:10px}
+.prog p{font-size:15px;color:var(--tinta);margin-bottom:16px}
+.prog .ficha{font-size:12.5px;font-weight:600;color:var(--oro-texto);letter-spacing:.04em;margin-top:auto;padding-top:14px;border-top:1px solid var(--linea)}
+
+/* ---------- en escena ---------- */
+.escena{overflow:hidden;padding-bottom:clamp(80px,10vw,120px)}
+.galeria{margin-top:44px;overflow:hidden}
+.galeria .pista{display:flex;gap:16px;width:max-content;animation:cinta 60s linear infinite}
+.galeria:hover .pista{animation-play-state:paused}
+.galeria figure{height:clamp(260px,40vw,420px);border-radius:var(--r);overflow:hidden;flex:none;position:relative}
+.galeria figure img{height:100%;width:auto;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.galeria figure:hover img{transform:scale(1.05)}
+.medios{display:grid;grid-template-columns:1fr;gap:1px;background:var(--linea);border:1px solid var(--linea);border-radius:var(--r);overflow:hidden;margin-top:60px}
+.medio{background:var(--crema);padding:24px;transition:background .4s}
+.medio:hover{background:#fff}
+.medio small{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--oro-texto);font-weight:700}
+.medio h4{font-family:var(--serif);font-size:24px;color:var(--navy);font-weight:600;line-height:1.15;margin-top:6px}
+@media(min-width:760px){.medios{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.medios{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- frase grande ---------- */
+.frase-grande{padding:clamp(90px,13vw,170px) 0;text-align:center;background:radial-gradient(60% 80% at 50% 50%,rgba(234,179,58,.16),transparent 70%),var(--crema-2);overflow:hidden}
+.frase-grande blockquote{font-family:var(--serif);font-size:clamp(38px,7vw,86px);line-height:1.05;color:var(--navy);max-width:16ch;margin:0 auto}
+.frase-grande blockquote .pal{display:inline-block;opacity:.12;transition:opacity .6s}
+.frase-grande blockquote .pal.on{opacity:1}
+.frase-grande cite{display:block;margin-top:26px;font-style:normal;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--oro-texto)}
+
+/* ---------- contacto ---------- */
+.contacto .caja{display:grid;grid-template-columns:1fr;border-radius:calc(var(--r) + 8px);overflow:hidden;background:#fff;border:1px solid var(--linea);box-shadow:0 50px 90px -60px rgba(13,34,64,.5)}
+.contacto .foto{position:relative;min-height:380px;background:linear-gradient(180deg,#F4EFE6,#E9DFCD)}
+.contacto .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.contacto .txt{padding:clamp(28px,5vw,64px)}
+.contacto h2{font-size:clamp(36px,5.4vw,58px);margin:12px 0 18px}
+.preguntas{list-style:none;margin:24px 0 30px;display:grid;gap:10px}
+.preguntas li{display:flex;gap:12px;font-family:var(--serif);font-size:21px;font-style:italic;color:var(--navy);line-height:1.3}
+.preguntas li::before{content:"";flex:none;width:18px;height:1px;background:var(--oro);margin-top:14px}
+.contacto .botones{display:flex;flex-wrap:wrap;gap:12px}
+.contacto .datos{margin-top:24px;font-size:14px;color:var(--gris)}
+.contacto .datos a{text-decoration:none;border-bottom:1px solid rgba(201,162,39,.6)}
+@media(min-width:960px){.contacto .caja{grid-template-columns:.85fr 1.15fr}}
+
+/* ---------- pie ---------- */
+footer{padding:70px 0 40px;border-top:1px solid var(--linea);margin-top:clamp(80px,10vw,130px)}
+footer .arriba{display:grid;gap:34px;grid-template-columns:1fr}
+footer .logo{width:180px}
+footer .lema{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--navy);margin-top:14px;max-width:26ch}
+footer h5{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--oro-texto);margin-bottom:12px}
+footer ul{list-style:none;display:grid;gap:8px;font-size:15px}
+footer ul a{text-decoration:none;color:var(--navy)}
+footer ul a:hover{color:var(--oro-texto)}
+.redes{display:flex;gap:10px}
+.redes a{width:44px;height:44px;border-radius:50%;border:1px solid var(--linea);display:grid;place-items:center;color:var(--navy);transition:all .35s var(--ease)}
+.redes a:hover{background:var(--navy);color:var(--oro-vivo);transform:translateY(-3px)}
+.redes svg{width:18px;height:18px}
+footer .abajo{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:50px;padding-top:22px;border-top:1px solid var(--linea);font-size:13px;color:var(--gris)}
+@media(min-width:900px){footer .arriba{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+
+/* WhatsApp flotante */
+.wa-flota{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;width:56px;height:56px;border-radius:50%;background:var(--navy);display:grid;place-items:center;box-shadow:0 16px 36px -14px rgba(13,34,64,.7);transform:scale(0);transition:transform .5s var(--ease)}
+.wa-flota.ver{transform:scale(1)}
+.wa-flota.en-reserva{transform:scale(0)!important}
+.wa-flota svg{width:26px;height:26px;color:var(--oro-vivo)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.hero h1 .ln>span,.hero-foto img.persona,.chip{opacity:1!important;transform:none!important}
+  .mascara img{clip-path:none!important}.frase-grande .pal{opacity:1!important}
+}
+
+/* ---------- lanzamiento ---------- */
+#lz{--hondo:#060F22;--oro-cl:#E9CB6B;--rojo:#A3341F;--verde:#1F7A4D}
+#lz button,#lz input,#lz select,#lz textarea{font:inherit;color:inherit}
+#lz .serif{font-family:var(--serif);font-variant-numeric:lining-nums}
+#lz .et{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--oro-texto)}
+#lz .et::before{content:"";width:28px;height:1px;background:var(--oro)}
+#lz h1,#lz h2,#lz h3{font-family:var(--serif);font-weight:600;color:var(--navy);line-height:1.04;font-variant-numeric:lining-nums;text-wrap:balance}
+#lz h2{font-size:clamp(34px,5.4vw,58px)}
+#lz .it{font-style:italic;color:var(--oro-texto)}
+#lz .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:15px 26px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s,background .3s;white-space:nowrap}
+#lz .btn:hover{transform:translateY(-2px)}
+#lz .btn-oro{background:var(--oro-vivo);color:var(--hondo);box-shadow:0 14px 34px -14px rgba(234,179,58,.8)}
+#lz .btn-navy{background:var(--navy);color:var(--crema)}
+#lz .btn-wa{background:#1F7A4D;color:#fff;box-shadow:0 14px 30px -14px rgba(31,122,77,.8)}
+#lz .escenario{position:relative;width:100%;height:calc(var(--bh) + 90px);perspective:1600px;perspective-origin:50% 40%;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;display:grid;place-items:center}
+#lz .escenario.arrastrando{cursor:grabbing}
+#lz .escenario::after{content:"";position:absolute;left:50%;bottom:14px;width:calc(var(--bw) * 1.15);height:26px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);filter:blur(6px);pointer-events:none}
+#lz .libro3d{--d:calc(var(--bw) * .08);position:relative;width:var(--bw);height:var(--bh);transform-style:preserve-3d;will-change:transform}
+#lz .cara{position:absolute;left:0;top:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#lz .cara.frente,#lz .cara.atras{width:var(--bw);height:var(--bh);background-size:100% 100%;border-radius:2px 5px 5px 2px}
+#lz .cara.frente{background-image:url(img/libro-portada.webp);transform:translateZ(calc(var(--d) / 2))}
+#lz .cara.frente::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.18) 1.4%,rgba(0,0,0,.06) 3%,transparent 7%),linear-gradient(115deg,rgba(255,255,255,.16),transparent 38%);pointer-events:none}
+#lz .cara.atras{background-image:url(img/libro-contra.webp);transform:rotateY(180deg) translateZ(calc(var(--d) / 2));border-radius:5px 2px 2px 5px}
+#lz .cara.lomo{width:var(--d);height:var(--bh);left:calc((var(--bw) - var(--d)) / 2);background:url(img/libro-lomo.webp) center/100% 100%;transform:rotateY(-90deg) translateZ(calc(var(--bw) / 2))}
+#lz .cara.hojas{width:calc(var(--d) - 2px);height:calc(var(--bh) - 6px);top:3px;left:calc((var(--bw) - var(--d)) / 2 + 1px);background:repeating-linear-gradient(90deg,#f4efe4 0 1px,#e2dccd 1px 2px);transform:rotateY(90deg) translateZ(calc(var(--bw) / 2 - 3px));box-shadow:inset 0 0 6px rgba(0,0,0,.18)}
+#lz .cara.arriba,#lz .cara.abajo{width:calc(var(--bw) - 6px);height:var(--d);top:calc((var(--bh) - var(--d)) / 2);left:0;background:repeating-linear-gradient(0deg,#f4efe4 0 1px,#e2dccd 1px 2px)}
+#lz .cara.arriba{transform:rotateX(90deg) translateZ(calc(var(--bh) / 2 - 2px))}
+#lz .cara.abajo{transform:rotateX(-90deg) translateZ(calc(var(--bh) / 2 - 2px))}
+#lz .btn-leer{background:#fff;color:var(--navy)}
+#lz .lector{position:fixed;inset:0;z-index:90;background:radial-gradient(90% 80% at 50% 30%,#13305a,#060F22);display:grid;grid-template-rows:auto 1fr auto;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px calc(env(safe-area-inset-bottom,0px) + 16px);color:#fff}
+#lz .lector[hidden]{display:none}
+#lz .lector .barra{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1100px;width:100%;margin:0 auto}
+#lz .lector .barra b{font-family:var(--serif);font-size:22px;color:var(--oro-cl)}
+#lz .cerrar{white-space:nowrap;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+#lz .mesa{display:grid;place-items:center;perspective:2400px;min-height:0;overflow:hidden}
+#lz .abierto{position:relative;width:calc(var(--pw) * var(--hojas));height:var(--ph);transform-style:preserve-3d}
+#lz .pagina{position:absolute;top:0;width:var(--pw);height:var(--ph);background:#FBF8F1;color:#2b2a26;overflow:hidden;font-family:var(--serif);font-size:calc(var(--pw) * .046);line-height:1.5;padding:calc(var(--pw) * .12) calc(var(--pw) * .1) calc(var(--pw) * .15);box-shadow:inset 0 0 30px rgba(120,100,60,.12)}
+#lz .pagina.izq{left:0;box-shadow:inset -18px 0 26px -16px rgba(0,0,0,.28),inset 0 0 30px rgba(120,100,60,.12);border-radius:4px 0 0 4px}
+#lz .pagina.der{right:0;box-shadow:inset 18px 0 26px -16px rgba(0,0,0,.22),inset 0 0 30px rgba(120,100,60,.12);border-radius:0 4px 4px 0}
+#lz .pagina p{text-indent:1.4em;margin:0 0 .35em;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+#lz .pagina h4{font-family:var(--serif);font-weight:600;font-size:1.9em;color:#0D2240;text-align:center;margin:.4em 0 .2em}
+#lz .pagina .orn{text-align:center;color:#B8901C;letter-spacing:.4em;margin-bottom:1em}
+#lz .pagina .folio{position:absolute;bottom:5%;left:0;right:0;text-align:center;font-family:var(--sans);font-size:.62em;letter-spacing:.2em;color:#9a8f78}
+#lz .pagina.portadilla{display:grid;align-content:center;justify-items:center;text-align:center;gap:.6em}
+#lz .pagina.portadilla .t1{font-family:var(--serif);font-weight:700;font-size:2.4em;line-height:1;color:#0D2240}
+#lz .pagina.portadilla .t2{font-style:italic;color:#8A6F14;font-size:1.05em;max-width:16em}
+#lz .pagina.portadilla .t3{font-family:var(--sans);font-size:.62em;letter-spacing:.3em;color:#5E6675;margin-top:1.4em}
+#lz .pagina.fin{display:grid;align-content:center;justify-items:center;text-align:center;gap:.8em}
+#lz .pagina.fin .t1{font-size:1.5em;color:#0D2240;font-weight:600}
+#lz .pagina.fin a{font-family:var(--sans);font-size:.7em;font-weight:800;background:#0D2240;color:#fff;text-decoration:none;border-radius:999px;padding:.9em 1.4em}
+#lz .hoja{position:absolute;top:0;width:var(--pw);height:var(--ph);transform-style:preserve-3d;transform-origin:left center;transition:transform .9s cubic-bezier(.45,.05,.25,1);z-index:5}
+#lz .hoja .pagina{left:0;right:auto;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#lz .hoja .pagina.reverso{transform:rotateY(180deg)}
+#lz .hoja.vuelta{transform:rotateY(-180deg)}
+#lz .hoja::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.18),transparent 30%);opacity:0;transition:opacity .9s}
+#lz .hoja.vuelta::after{opacity:1}
+#lz .controles-lector{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:12px}
+#lz .controles-lector button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(233,203,107,.6);background:rgba(6,15,34,.4);color:#fff;font-size:22px;cursor:pointer}
+#lz .controles-lector button:disabled{opacity:.3;cursor:default}
+#lz .controles-lector span{font-size:13px;color:#C7CFDB;min-width:90px;text-align:center}
+@media(max-width:640px){#lz .solo-pc{display:none}
+#lz .lector .barra b{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){#lz .hoja{transition:none}
+}
+@media(max-width:640px){#lz .lzsec{padding-block:52px}
+#lz .dato{padding:18px;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline}
+#lz .dato small{grid-column:1/-1}
+#lz .dato span{grid-column:1/-1}
+#lz .dato a.waze{grid-column:1/-1}
+#lz .incluye{margin-top:40px}
+#lz .lzcaja{padding:20px 16px;border-radius:20px}
+#lz .opciones{grid-template-columns:1fr}
+}
+#lz .lzsec{padding-block:clamp(64px,9vw,110px)}
+#lz .detalles{display:grid;gap:18px;margin-top:36px}
+@media(min-width:760px){#lz .detalles{grid-template-columns:repeat(4,1fr)}
+}
+#lz .dato{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:24px 22px;display:grid;gap:6px;align-content:start}
+#lz .dato small{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--oro-texto)}
+#lz .dato b{font-family:var(--serif);font-size:28px;line-height:1.08;color:var(--navy)}
+#lz .dato span{font-size:14px;color:var(--gris)}
+#lz .dato a.waze{margin-top:10px;justify-self:start;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--navy);text-decoration:none;border:1.5px solid var(--navy);border-radius:999px;padding:8px 14px}
+#lz .incluye{display:grid;gap:28px;margin-top:56px;align-items:center}
+@media(min-width:900px){#lz .incluye{grid-template-columns:.9fr 1.1fr}
+}
+#lz .lzfoto{position:relative;border-radius:24px;overflow:hidden;background:#e3d5e0;aspect-ratio:4/5;max-width:440px;width:100%;justify-self:center}
+#lz .lzfoto img{width:100%;height:100%;object-fit:cover;object-position:60% 20%}
+#lz .precio{display:flex;align-items:baseline;gap:12px;margin-top:20px}
+#lz .precio b{font-family:var(--serif);font-size:clamp(56px,8vw,84px);color:var(--navy);line-height:.9}
+#lz .precio span{font-size:16px;color:var(--gris)}
+#lz .lista{list-style:none;display:grid;gap:14px;margin-top:26px}
+#lz .lista li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:17px}
+#lz .lista li i{width:34px;height:34px;border-radius:50%;background:var(--arena);display:grid;place-items:center;font-style:normal;color:var(--oro-texto);font-weight:800}
+#lz .nota{margin-top:22px;font-size:14px;color:var(--gris);border-left:3px solid var(--oro);padding-left:14px}
+#lz .reserva{background:linear-gradient(180deg,var(--crema) 0%,var(--crema-2) 100%)}
+#lz .lzcaja{max-width:640px;margin:34px auto 0;background:#fff;border:1px solid var(--linea);border-radius:24px;padding:clamp(22px,4vw,40px);box-shadow:0 30px 60px -40px rgba(13,34,64,.35)}
+#lz .lzcampo{display:grid;gap:6px;margin-bottom:16px}
+#lz .lzcampo label{font-size:14px;font-weight:700;color:var(--navy)}
+#lz .lzcampo input{width:100%;border:1.5px solid rgba(13,34,64,.2);border-radius:12px;padding:13px 14px;font-size:16px;background:var(--crema)}
+#lz .lzcampo input:focus{outline:none;border-color:var(--oro);background:#fff}
+#lz .lzcampo .ayuda{font-size:13px;color:var(--gris)}
+#lz .err{border-color:var(--rojo)!important;background:#fdf3f1!important}
+#lz .pregunta{border:1.5px solid rgba(13,34,64,.2);border-radius:14px;padding:14px;margin-bottom:16px}
+#lz .pregunta.err{border-color:var(--rojo)}
+#lz .pregunta p{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:10px}
+#lz .opciones{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#lz .opciones button{border:1.5px solid rgba(13,34,64,.22);border-radius:12px;padding:12px;background:var(--crema);font-weight:700;cursor:pointer}
+#lz .opciones button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+#lz .total{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--arena);border-radius:14px;padding:14px 16px;margin:6px 0 18px;font-weight:700;color:var(--navy)}
+#lz .total b{font-family:var(--serif);font-size:30px}
+#lz .lztrampa{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+#lz .mensaje{display:none;margin-bottom:16px;border-radius:12px;padding:12px 14px;font-size:15px;background:#fdf3f1;color:var(--rojo);border:1px solid rgba(163,52,31,.25)}
+#lz .mensaje.ver{display:block}
+#lz form .btn{width:100%}
+#lz .fino{font-size:13px;color:var(--gris);margin-top:12px;text-align:center}
+#lz .listo{display:none;text-align:center}
+#lz .listo .ok{width:64px;height:64px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;font-size:30px;margin:0 auto 14px}
+#lz .listo h3{font-size:34px}
+#lz .listo .resumen{margin:18px 0;text-align:left;background:var(--crema);border-radius:14px;padding:16px;display:grid;gap:6px;font-size:15px}
+#lz .listo .resumen b{color:var(--navy)}
+#lz .pasos{text-align:left;margin:16px 0 20px;display:grid;gap:10px;font-size:15px}
+#lz .pasos div{display:grid;grid-template-columns:28px 1fr;gap:10px}
+#lz .pasos span{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+#lz .agotado{display:none;text-align:center}
+#lz .agotado h3{font-size:32px}
+
+/* portada del lanzamiento, sobre el fondo blanco */
+#lz .portada{overflow:hidden;background:radial-gradient(60% 55% at 78% 40%,rgba(234,179,58,.20),transparent 70%),radial-gradient(50% 40% at 10% 90%,rgba(201,162,39,.10),transparent 70%),var(--crema)}
+#lz .portada>.wrap{display:grid;grid-template-columns:minmax(0,1fr)}
+#lz .portada-texto{padding-top:24px;position:relative;z-index:4}
+#lz .portada-logo{width:min(230px,56vw);margin-bottom:20px}
+#lz .portada h1{font-size:clamp(58px,8.2vw,118px);line-height:.92;letter-spacing:-.015em;margin:18px 0 16px;font-weight:600}
+#lz .portada .sub{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.3vw,28px);line-height:1.25;color:var(--navy-2);max-width:26ch}
+#lz .fecha-l{display:grid;gap:4px;margin-top:22px;border-left:3px solid var(--oro);padding-left:16px}
+#lz .fecha-l b{font-family:var(--serif);font-size:clamp(34px,3.6vw,48px);line-height:1;color:var(--oro-texto);font-weight:700;font-variant-numeric:lining-nums}
+#lz .fecha-l span{font-size:16px;color:var(--tinta)}
+#lz .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+#lz .btn-linea{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(13,34,64,.3)}
+#lz .pie-acc{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:18px 0 28px}
+#lz .cupo-l{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:700;color:var(--navy)}
+#lz .cupo-l i{width:9px;height:9px;border-radius:50%;background:var(--oro-vivo);box-shadow:0 0 0 4px rgba(234,179,58,.25)}
+#lz .leer-l{background:none;border:0;border-bottom:1px solid var(--oro);padding:4px 0;font-weight:700;font-size:15px;color:var(--navy);cursor:pointer}
+#lz .portada-foto{position:relative;height:540px;display:flex;justify-content:center;align-items:flex-end}
+#lz .portada-foto .aro{position:absolute;left:54%;bottom:6%;width:min(90vw,540px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 50% 45%,#FBF4E4 0%,#F3E3C2 55%,#EAD3A2 100%);box-shadow:inset 0 0 0 1px rgba(201,162,39,.35)}
+#lz .recorte{position:absolute;inset:0 -48px;overflow:hidden;pointer-events:none;z-index:2}
+#lz .recorte img{position:absolute;left:64%;top:0;transform:translateX(-50%);height:112%;width:auto;max-width:none}
+#lz .libro-frente{position:absolute;z-index:3;left:-2%;bottom:10px;width:min(56%,330px);display:grid;justify-items:center;gap:8px}
+#lz .libro-frente .escenario{height:calc(var(--bh) + 40px)}
+#lz .vistas{display:flex;flex-wrap:nowrap;gap:6px}
+#lz .vistas button{border:1px solid rgba(13,34,64,.22);background:rgba(255,255,255,.9);color:var(--navy);border-radius:999px;padding:9px 12px;font-size:12.5px;font-weight:700;cursor:pointer}
+#lz .vistas button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+#lz .lista li>span,#lz .dato{min-width:0}
+@media(min-width:960px){
+  #lz .portada>.wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+  #lz .portada-texto{padding-block:8px 30px}
+  #lz .portada-foto{height:clamp(520px,calc(100svh - 108px),780px);align-self:end}
+  #lz .portada-logo{width:190px;margin-bottom:14px}#lz .portada h1{font-size:clamp(58px,7.4vw,110px);margin:12px 0 12px}#lz .fecha-l{margin-top:16px}#lz .acciones{margin-top:20px}#lz .pie-acc{margin-bottom:0}
+  #lz .libro-frente{left:-6%;bottom:22px}
+}
+@media(max-width:640px){#lz .et{letter-spacing:.1em;font-size:11.5px}#lz .portada-logo{width:170px;margin-bottom:14px}#lz .portada-foto{height:500px}#lz .recorte img{height:104%;left:62%}#lz .libro-frente{left:0;width:170px;bottom:14px;justify-items:start}#lz .libro-frente .escenario{height:calc(var(--bh) + 26px)}#lz .acciones{display:grid}#lz .acciones .btn{width:100%}}
+#lz [id]{scroll-margin-top:72px}
+/* franja de la marca (antes era la portada) */
+.marca-b{padding:clamp(64px,9vw,112px) 0;text-align:center;background:radial-gradient(60% 80% at 50% 50%,rgba(234,179,58,.14),transparent 70%),var(--crema)}
+.marca-b .et-n{font-size:12.5px;font-weight:700;letter-spacing:.36em;text-transform:uppercase;color:var(--navy)}
+.marca-b h2{margin:18px auto 18px;max-width:17ch}
+.marca-b .frase{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.6vw,26px);color:var(--oro-texto);margin-bottom:28px}
+.marca-b .num{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 48px;margin-bottom:32px}
+.marca-b .num b{display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--navy);font-variant-numeric:lining-nums}
+.marca-b .num small{font-size:14px;color:var(--gris)}
+html.captura .rv{opacity:1;transform:none}html.captura .mascara img{clip-path:none;transform:none}
+</style>
+</head>
+<body>
+
+<div class="precarga" aria-hidden="true"><img src="img/logo-rebe.png" alt=""><span class="hilo"></span></div>
+<div class="progreso" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#inicio" class="marca" aria-label="Rebe Bustamante, inicio"><img src="img/logo-rebe.png" alt="Rebe B"></a>
+    <nav aria-label="Principal"><ul>
+      <li><a href="#lanzamiento">Lanzamiento</a></li>
+      <li><a href="#libro">El libro</a></li>
+      <li><a href="#lo-que-hace">Lo que hace</a></li>
+      <li><a href="#empresas">Empresas</a></li>
+      <li><a href="#programas">Programas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul></nav>
+    <a href="#reservar" class="btn btn-navy btn-chico cta-nav">Reservar mi lugar <span class="flecha">→</span></a>
+    <button class="menu-btn" aria-label="Abrir menú" id="abrirMenu"><span></span></button>
+  </div>
+</header>
+<div class="panel" id="panel" aria-hidden="true">
+  <button class="menu-btn cerrar" aria-label="Cerrar menú" id="cerrarMenu">✕</button>
+  <a href="#lanzamiento">Lanzamiento</a><a href="#reservar">Reservar</a><a href="#libro">El libro</a><a href="#lo-que-hace">Lo que hace</a><a href="#empresas">Empresas</a><a href="#programas">Programas</a><a href="#contacto">Contacto</a>
+</div>
+
+<main>
+<!-- ============ 1. PORTADA: EL LANZAMIENTO ============ -->
+<div id="lz">
+<section class="portada" id="inicio">
+  <div class="wrap">
+    <div class="portada-texto">
+      <img class="portada-logo" src="img/logo-rebe.png" alt="Rebe B — logo de Rebe Bustamante">
+      <div class="et">Lanzamiento oficial · Cena de gala</div>
+      <h1>Bendito <span class="it">Desierto</span></h1>
+      <p class="sub">Acompáñeme en la presentación oficial de mi libro.</p>
+      <div class="fecha-l"><b>Sábado 16 de enero</b><span id="horaHero">2027 · Casa Protocolo, Barrio Amón</span></div>
+      <div class="acciones">
+        <a class="btn btn-navy" href="#reservar">Reservar mi lugar <span aria-hidden="true">→</span></a>
+        <a class="btn btn-linea" href="https://waze.com/ul/hd1u0wbfmz" target="_blank" rel="noopener">Cómo llegar (Waze)</a>
+      </div>
+      <div class="pie-acc"><span class="cupo-l"><i></i><span id="cupoHero">Cupo limitado: solo 50 personas</span></span><button type="button" class="leer-l" id="abrirLector">📖 Leer las primeras páginas</button></div>
+    </div>
+    <div class="portada-foto">
+      <div class="aro"></div>
+      <div class="recorte"><img src="img/rebe-pie.webp" alt="Rebe Bustamante, autora de Bendito Desierto" fetchpriority="high"></div>
+      <div class="libro-frente">
+        <div class="escenario" id="escenario" aria-label="Libro Bendito Desierto en 3D. Arrástrelo para girarlo.">
+<div class="libro3d" id="lzLibro">
+          <div class="cara frente" role="img" aria-label="Portada de Bendito Desierto"></div>
+          <div class="cara atras" role="img" aria-label="Contraportada de Bendito Desierto"></div>
+          <div class="cara lomo"></div>
+          <div class="cara hojas"></div>
+          <div class="cara arriba"></div>
+          <div class="cara abajo"></div>
+        </div>
+        </div>
+        <div class="vistas" role="group" aria-label="Vistas del libro">
+          <button type="button" data-vista="portada" aria-pressed="true">Portada</button>
+          <button type="button" data-vista="lomo" aria-pressed="false">Lomo</button>
+          <button type="button" data-vista="contra" aria-pressed="false">Contraportada</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lzsec" id="lanzamiento">
+  <div class="wrap">
+    <div class="et">Los detalles</div>
+    <h2>Una noche para celebrar <span class="it">lo que el desierto enseñó</span></h2>
+    <div class="detalles">
+      <div class="dato"><small>Día</small><b>Sábado</b><span>16 de enero de 2027</span></div>
+      <div class="dato"><small>Hora</small><b id="horaDato">Muy pronto</b><span id="horaNota">Le avisamos por WhatsApp</span></div>
+      <div class="dato"><small>Lugar</small><b>Casa Protocolo</b><span>Barrio Amón, San José</span><a class="waze" href="https://waze.com/ul/hd1u0wbfmz" target="_blank" rel="noopener">Abrir en Waze ↗</a></div>
+      <div class="dato"><small>Cupo</small><b>50 personas</b><span id="cupoDato">Una persona y su invitado por reserva</span></div>
+    </div>
+
+    <div class="incluye">
+      <div class="lzfoto"><img src="img/rebe-gala.webp" alt="Rebe Bustamante, autora de Bendito Desierto" loading="lazy"></div>
+      <div>
+        <div class="et">Su entrada</div>
+        <h2>Cena de gala y <span class="it">presentación del libro</span></h2>
+        <div class="precio"><b>$50</b><span>por persona</span></div>
+        <ul class="lista">
+          <li><i>1</i><span><b>La cena de gala</b>, en Casa Protocolo.</span></li>
+          <li><i>2</i><span><b>Un regalo de parte de Rebe</b> para cada asistente.</span></li>
+          <li><i>3</i><span><b>Ofertas especiales</b> en las asesorías y consultorías de Rebe, solo para quienes asistan.</span></li>
+          <li><i>4</i><span>La presentación oficial de <b>Bendito Desierto</b>, contada por su autora.</span></li>
+        </ul>
+        <p class="nota">Cada reserva es para una persona y, si desea, un invitado. Después de reservar le escribimos por WhatsApp con los datos para el pago.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lzsec reserva" id="reservar">
+  <div class="wrap">
+    <div style="text-align:center">
+      <div class="et">Reserve su lugar</div>
+      <h2>Confirme su <span class="it">asistencia</span></h2>
+      <p style="margin-top:12px;color:var(--gris)" id="cupoForm">Cupo limitado a 50 personas.</p>
+    </div>
+
+    <div class="lzcaja">
+      <form id="form" novalidate>
+        <div class="mensaje" id="msg" role="alert"></div>
+        <div class="lzcampo"><label for="nombre">Nombre y apellidos</label><input id="nombre" autocomplete="name" placeholder="Ej.: María Fernanda Rojas" required></div>
+        <div class="lzcampo"><label for="telefono">WhatsApp</label><input id="telefono" inputmode="tel" autocomplete="tel" placeholder="8888-8888" required><span class="ayuda">Un número por reserva. Ahí le confirmamos todo.</span></div>
+        <div class="lzcampo"><label for="correo">Correo electrónico <span style="font-weight:500;color:var(--gris)">(opcional)</span></label><input id="correo" type="email" autocomplete="email" placeholder="nombre@correo.com"></div>
+        <div class="pregunta" id="pregInv">
+          <p>¿Va con un invitado?</p>
+          <div class="opciones">
+            <button type="button" data-inv="no" aria-pressed="false">No, voy solo/a</button>
+            <button type="button" data-inv="si" aria-pressed="false">Sí, con un invitado</button>
+          </div>
+        </div>
+        <div class="lzcampo" id="campoInv" hidden><label for="invitado">Nombre y apellidos de su invitado</label><input id="invitado" autocomplete="off" placeholder="Ej.: Andrés Mora Solís"></div>
+        <input class="lztrampa" id="sitio" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="total"><span id="totalTxt">1 persona</span><b id="totalMonto">$50</b></div>
+        <button class="btn btn-navy" type="submit" id="enviar">Reservar mi lugar</button>
+        <p class="fino">Sus datos solo se usan para esta reserva.</p>
+      </form>
+
+      <div class="listo" id="listo">
+        <div class="ok">✓</div>
+        <h3>¡Su lugar está apartado!</h3>
+        <div class="resumen" id="resumen"></div>
+        <div class="pasos">
+          <div><span>1</span><p><b>Confirme por WhatsApp</b> tocando el botón verde. El mensaje ya va escrito.</p></div>
+          <div><span>2</span><p>Le respondemos con los <b>datos para el pago</b>.</p></div>
+          <div><span>3</span><p>Con el pago, su reserva queda <b>confirmada</b>.</p></div>
+        </div>
+        <a class="btn btn-wa" id="lzBtnWa" href="#" target="_blank" rel="noopener" style="width:100%">Confirmar por WhatsApp</a>
+        <p class="fino" id="waTxt">WhatsApp de Rebe: 8751-7643</p>
+      </div>
+
+      <div class="agotado" id="agotado">
+        <h3>El cupo está completo</h3>
+        <p style="margin:10px 0 18px;color:var(--gris)">Ya se reservaron los 50 lugares. Escríbanos y le avisamos si se libera alguno.</p>
+        <a class="btn btn-wa" href="https://wa.me/50687517643?text=Hola%2C%20Rebe.%20Quisiera%20estar%20en%20lista%20de%20espera%20para%20el%20lanzamiento%20de%20Bendito%20Desierto%20(16%20de%20enero)." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lector" id="lector" hidden role="dialog" aria-modal="true" aria-label="Primeras páginas de Bendito Desierto">
+  <div class="barra"><b>Bendito Desierto <span class="solo-pc">· Introducción</span></b><button class="cerrar" id="cerrarLector" type="button">Cerrar ✕</button></div>
+  <div class="mesa" id="mesa"><div class="abierto" id="abierto"></div></div>
+  <div class="controles-lector"><button type="button" id="ant" aria-label="Página anterior">‹</button><span id="folio"></span><button type="button" id="sig" aria-label="Página siguiente">›</button></div>
+</div>
+</div>
+
+<!-- ============ LA MARCA DE REBE ============ -->
+<section class="marca-b" id="rebe"><div class="wrap">
+  <div class="et-n">Rebe Bustamante</div>
+  <h2>Empresas que crecen <em class="oro-i">sin perder su humanidad.</em></h2>
+  <p class="frase">«Todo lo que necesitas ya está dentro de ti.»</p>
+  <div class="num"><div><b>20</b><small>años en recursos humanos</small></div><div><b>+500</b><small>empresas capacitadas</small></div><div><b>15+</b><small>países con conferencias</small></div></div>
+  <a class="btn btn-navy magnet" href="#contacto">Conversemos sobre su empresa <span class="flecha">→</span></a>
+</div></section>
+
+<div class="cinta" aria-hidden="true"><div class="pista">
+  <span>Cultura organizacional</span><span>Selección con evidencia</span><span>Desarrollo de liderazgo</span><span>Clima laboral</span><span>Capacitación a la medida</span><span>Psicometría</span>
+  <span>Cultura organizacional</span><span>Selección con evidencia</span><span>Desarrollo de liderazgo</span><span>Clima laboral</span><span>Capacitación a la medida</span><span>Psicometría</span>
+</div></div>
+
+<!-- ============ 2. BENDITO DESIERTO ============ -->
+<section class="libro sec" id="libro">
+  <svg class="dunas" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 260 C 240 200 420 300 720 250 S 1200 190 1600 260 L1600 400 L0 400Z" fill="#EEDDBE" opacity=".55"/>
+    <path d="M0 310 C 300 260 520 340 820 300 S 1250 250 1600 320 L1600 400 L0 400Z" fill="#E8D2A8" opacity=".45"/>
+    <path d="M0 350 C 260 320 560 380 900 345 S 1300 320 1600 360 L1600 400 L0 400Z" fill="#F7F5F1" opacity=".9"/>
+  </svg>
+  <div class="polvo" id="polvo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="grid">
+      <div class="libro-escena rv" id="escenaLibro">
+        <div class="halo"></div>
+        <div class="libro-3d" id="libro3d"><div class="flota"><img src="img/libro-3d.webp" alt="Libro Bendito Desierto de Rebe Bustamante"><span class="brilla"></span></div></div>
+        <div class="sombra-piso"></div>
+      </div>
+      <div>
+        <div class="sello rv"><span class="punto"></span>Lanzamiento oficial · 16 de enero de 2027</div>
+        <h2 class="rv rv-d1">Bendito <em class="oro-i brillo">Desierto</em></h2>
+        <p class="sub rv rv-d2">El dolor que casi me destruyó… fue el mismo que me enseñó a volar.</p>
+        <p class="lead rv rv-d2">Una historia de vida convertida en método. En doce capítulos, Rebe cuenta los desiertos que casi la quiebran y cómo cada uno se volvió un paso de la <strong>Ruta M.A.R.I.P.O.S.A.</strong>: mirar de frente la propia historia, soltar lo que pesa y alzar las alas desde quien uno realmente es.</p>
+        <p class="lead rv rv-d3" style="margin-top:14px">Un libro escrito desde la fe, para quien lleva demasiado tiempo siendo fuerte para todos: gente de gestión humana, líderes de empresa, madres y padres que sostienen una casa.</p>
+        <div class="datos-libro rv rv-d3">
+          <div><b>12</b><span>capítulos</span></div>
+          <div><b>8</b><span>pasos de la Ruta</span></div>
+          <div><b>12</b><span>«Líderes en el Desierto»</span></div>
+          <div><b>1</b><span>guía para grupos y equipos</span></div>
+        </div>
+        <div class="rv rv-d4" style="margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+          <a class="btn btn-navy" href="#reservar">Reservar para la cena de gala <span class="flecha">→</span></a>
+          <span style="font-size:14px;color:var(--gris)">Sábado 16 de enero · Casa Protocolo, Barrio Amón · cupo 50</span>
+        </div>
+        <div class="lista-espera rv rv-d4" id="listaEspera" hidden>
+          <form id="formLista" novalidate>
+            <h3>Sea de los primeros en tenerlo</h3>
+            <p>Únase a la lista de espera y le avisamos el día del lanzamiento.</p>
+            <div class="campo"><input id="fNombre" name="nombre" placeholder=" " autocomplete="name" required><label for="fNombre">Nombre completo</label></div>
+            <div class="campo"><input id="fWhats" name="whatsapp" placeholder=" " inputmode="tel" autocomplete="tel" required><label for="fWhats">WhatsApp</label></div>
+            <div class="campo"><input id="fCorreo" name="correo" type="email" placeholder=" " autocomplete="email" required><label for="fCorreo">Correo electrónico</label></div>
+            <input class="trampa" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn-oro magnet" type="submit">Quiero estar en la lista <span class="flecha">→</span></button>
+            <p class="fino">Sus datos se usan solo para avisarle del libro. Nada de mensajes de más.</p>
+          </form>
+          <div class="gracias">
+            <div class="ok">✓</div>
+            <h3>¡Ya está en la lista!</h3>
+            <p id="graciasTxt">Le escribiremos el día del lanzamiento.</p>
+          </div>
+        </div>
+        <div class="ruta rv" style="margin-top:34px">
+          <div class="etiqueta" style="margin-bottom:12px">La Ruta M.A.R.I.P.O.S.A.</div>
+          <div class="letras" id="letras"></div>
+          <div class="paso" id="paso" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <p class="cita-libro rv">«No sobreviviste para vivir pequeño.»<small>Bendito Desierto</small></p>
+  </div>
+</section>
+
+<!-- ============ 3. LO QUE HACE ============ -->
+<section class="hace sec" id="lo-que-hace">
+  <div class="wrap">
+    <div class="cabeza">
+      <div>
+        <div class="etiqueta rv">Lo que hace</div>
+        <h2 class="rv rv-d1" style="margin-top:18px">Convierte la gestión humana en <em class="oro-i">resultados que se sostienen.</em></h2>
+      </div>
+      <p class="lead rv rv-d2">Veinte años en recursos humanos le enseñaron que las empresas no cambian desde el organigrama, sino desde la conciencia de quienes las dirigen. Por eso une el rigor de la gestión —procesos, métricas, psicometría— con una pregunta que pocos hacen en la sala de juntas: <em>¿cómo está realmente la gente detrás de los números?</em></p>
+    </div>
+
+    <div class="verbos">
+      <div class="verbo rv"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="21" cy="21" r="12"/><line x1="30" y1="30" x2="41" y2="41"/><polyline points="14,23 19,18 23,22 28,16"/></svg><h3>Diagnostica</h3><p>El clima, la cultura y el desempeño de su organización, para decidir con datos y no con intuiciones.</p></div>
+      <div class="verbo rv rv-d1"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="15" r="7"/><path d="M10 41c1.5-8 7-12 14-12s12.5 4 14 12"/><polyline points="30,22 34,26 42,17"/></svg><h3>Selecciona</h3><p>Al talento con evidencia: psicometría, entrevistas por competencias y evaluación objetiva de cada candidato.</p></div>
+      <div class="verbo rv rv-d2"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 18l18-9 18 9-18 9z"/><path d="M13 22v9c0 3 5 6 11 6s11-3 11-6v-9"/><line x1="42" y1="18" x2="42" y2="30"/></svg><h3>Forma</h3><p>A líderes y equipos con programas a la medida de la etapa de su empresa, no con charlas de catálogo.</p></div>
+      <div class="verbo rv rv-d3"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 34c6 0 8-8 14-8s8 8 14 8 6-4 8-6"/><path d="M6 22c6 0 8-8 14-8s8 8 14 8 6-4 8-6"/></svg><h3>Acompaña</h3><p>El cambio de cultura, de la estrategia a la práctica diaria, hasta que se nota en cómo trabaja la gente.</p></div>
+    </div>
+
+    <div class="bio">
+      <div class="bio-foto mascara"><img src="img/rebe-blanco.jpg" alt="Rebe Bustamante" loading="lazy"><span class="marco"></span></div>
+      <div class="bio-texto">
+        <div class="etiqueta rv">Quién está detrás</div>
+        <h3 class="rv rv-d1" style="font-size:clamp(32px,4.6vw,48px);margin:14px 0 22px">Rebe Bustamante</h3>
+        <p class="rv rv-d1">Fundó <strong>GTI, Gestionadora de Talento Integral</strong>, la firma desde la que acompaña a empresas en todo el ciclo de su gente: atraerla, evaluarla, administrarla y desarrollarla.</p>
+        <p class="rv rv-d2">Hace trece años trajo a Costa Rica <strong>Psicoweb</strong>, la plataforma de evaluación psicométrica con la que hoy las organizaciones seleccionan y desarrollan talento con datos. Es su <strong>Growth Partner</strong> en el país.</p>
+        <p class="rv rv-d2">Ha capacitado a más de 500 empresas y ha llevado sus conferencias a más de 15 países de Latinoamérica. Es conferencista acreditada por la International Coaching &amp; Speaker Federation y autora de «Bendito Desierto».</p>
+        <p class="cita rv rv-d3">«Nadie puede liderar a otros si primero no aprende a liderarse a sí mismo.»</p>
+      </div>
+    </div>
+
+    <div class="construyo">
+      <div class="etiqueta rv">Lo que construyó</div>
+      <h3 class="titulo rv rv-d1">Dos empresas que respaldan <em class="oro-i">cada proceso</em></h3>
+      <div class="empresas-eco">
+        <article class="eco rv">
+          <div class="top"><img src="img/logo-gti.png" alt="GTI Gestionadora de Talento Integral"><span class="rol">Fundadora</span></div>
+          <h4>GTI · Gestionadora de Talento Integral</h4>
+          <p>Integra en una sola relación lo que una empresa suele repartir entre muchos proveedores. No llega como un proveedor más: se vuelve una extensión estratégica de su equipo.</p>
+          <div class="chips"><span>Atracción y selección</span><span>Evaluación del talento</span><span>Outsourcing y planillas</span><span>Desarrollo organizacional</span><span>Capacitación</span><span>Asesoría legal</span><span>Servicios contables</span><span>Soluciones tecnológicas</span></div>
+          <a class="enlace" href="https://gticr.net" target="_blank" rel="noopener">Conocer GTI <span class="flecha">→</span></a>
+        </article>
+        <article class="eco rv rv-d1">
+          <div class="top"><img src="img/logo-psicoweb.png" alt="Psicoweb" style="height:44px;margin-top:8px"><span class="rol">Growth Partner</span></div>
+          <h4>Psicoweb Costa Rica</h4>
+          <p>La plataforma de evaluación que Rebe trajo al país en 2013: pruebas psicométricas en línea para contratar y promover con evidencia, desde pymes en crecimiento hasta grandes instituciones.</p>
+          <div class="chips"><span>Psicometría</span><span>LPC</span><span>TPS</span><span>CONOCIWEB</span></div>
+          <a class="enlace" href="https://psicowebcr.com" target="_blank" rel="noopener">Conocer Psicoweb <span class="flecha">→</span></a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. PARA QUIÉN TRABAJA ============ -->
+<section class="banda sec" id="empresas">
+  <div class="luz" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <div class="etiqueta rv">Para quién trabaja</div>
+    <h2 class="rv rv-d1" style="margin-top:18px;max-width:18ch">Empresas <em class="oro-i" style="color:var(--oro-vivo)">públicas y privadas</em> que se toman en serio a su gente.</h2>
+    <div class="sectores">
+      <div class="sector rv"><span class="num">01</span><h3>Sector público</h3><p>Procesos de selección y evaluación objetivos y medibles, y formación para jefaturas y equipos que atienden a la ciudadanía.</p></div>
+      <div class="sector rv rv-d1"><span class="num">02</span><h3>Sector privado</h3><p>De pymes en crecimiento a multinacionales: alta rotación, contratación masiva, puestos críticos o de confianza, y líderes que hay que formar para la siguiente etapa.</p></div>
+    </div>
+    <div class="cifras">
+      <div class="cifra rv"><b class="serif"><span class="contar" data-n="20">0</span></b><span>años en gestión de recursos humanos</span></div>
+      <div class="cifra rv rv-d1"><b class="serif"><span class="contar" data-n="500">0</span><sup>+</sup></b><span>empresas capacitadas</span></div>
+      <div class="cifra rv rv-d2"><b class="serif"><span class="contar" data-n="15">0</span><sup>+</sup></b><span>países con conferencias impartidas</span></div>
+      <div class="cifra rv rv-d3"><b class="serif"><span class="contar" data-n="13">0</span></b><span>años con Psicoweb en Costa Rica</span></div>
+    </div>
+    <div class="alcance rv">
+      <p>Desde Costa Rica, con alianzas en <em>Centroamérica, México y el Caribe</em>.</p>
+      <p>Con conferencias en México, Costa Rica, Panamá, Ecuador, Colombia, Perú <em>y más</em>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. PROGRAMAS ============ -->
+<section class="sec" id="programas">
+  <div class="wrap">
+    <div class="prog-cabeza">
+      <div>
+        <div class="etiqueta rv">Programas</div>
+        <h2 class="rv rv-d1" style="margin-top:18px">Para que el cambio <em class="oro-i">no se quede en la sala.</em></h2>
+      </div>
+      <p class="lead rv rv-d2">Cada programa se ajusta a su empresa: virtual o presencial, para equipos de recursos humanos, jefaturas o la alta gerencia.</p>
+    </div>
+    <div class="filtros rv" id="filtros">
+      <button class="activo" data-f="todos">Todos</button>
+      <button data-f="capacitacion">Capacitación</button>
+      <button data-f="taller">Talleres</button>
+      <button data-f="conferencia">Conferencias</button>
+    </div>
+    <div class="programas">
+      <article class="prog rv" data-t="capacitacion">
+        <div class="foto"><img src="img/escena-taller.jpg" alt="Rebe Bustamante en un curso-taller" loading="lazy"><span class="n">01</span><span class="tipo">Curso-taller</span></div>
+        <div class="cuerpo"><h3>Psicometría estratégica para RH</h3><p>Enseña a su equipo de recursos humanos a usar las pruebas psicométricas para decidir: a quién contratar, a quién promover y cómo desarrollar a cada persona.</p><div class="ficha">4 sesiones · 8 horas · virtual o presencial · con certificado</div></div>
+      </article>
+      <article class="prog rv rv-d1" data-t="capacitacion">
+        <div class="foto"><img src="img/escena-aula.jpg" alt="Rebe Bustamante capacitando a un equipo" loading="lazy" style="object-position:center 30%"><span class="n">02</span><span class="tipo">Capacitación corporativa</span></div>
+        <div class="cuerpo"><h3>Capacitación a la medida</h3><p>Liderazgo, comunicación, servicio al cliente, trabajo en equipo y gestión del cambio, diseñados después de entender dónde está hoy su organización.</p><div class="ficha">Programas a la medida · para jefaturas y equipos</div></div>
+      </article>
+      <article class="prog rv rv-d2" data-t="capacitacion">
+        <div class="foto"><img src="img/escena-micro.jpg" alt="Rebe Bustamante dando un programa de servicio" loading="lazy" style="object-position:center 25%"><span class="n">03</span><span class="tipo">Programa de servicio</span></div>
+        <div class="cuerpo"><h3>Metodología y Cultura Disney</h3><p>Lleva a su equipo los principios de calidad de servicio de la metodología Disney, en la que Rebe está certificada, para que la experiencia del cliente deje de depender de la buena voluntad.</p><div class="ficha">Calidad de servicio · certificación de Rebe</div></div>
+      </article>
+      <article class="prog rv" data-t="taller">
+        <div class="foto"><img src="img/escena-publico.jpg" alt="Rebe Bustamante con un grupo en taller" loading="lazy" style="object-position:center 35%"><span class="n">04</span><span class="tipo">Taller transformacional</span></div>
+        <div class="cuerpo"><h3>Método M.A.R.I.P.O.S.A.</h3><p>Ocho movimientos para que personas, líderes y equipos suelten lo que ya no los sostiene y asuman la identidad, el propósito y la responsabilidad que nacen después.</p><div class="ficha">Metodología propia · nace de «Bendito Desierto»</div></div>
+      </article>
+      <article class="prog rv rv-d1" data-t="conferencia">
+        <div class="foto"><img src="img/escena-podio.jpg" alt="Rebe Bustamante en el podio" loading="lazy" style="object-position:center 30%"><span class="n">05</span><span class="tipo">Conferencia</span></div>
+        <div class="cuerpo"><h3>It's Lonely at the Top</h3><p>Para directores y alta gerencia: el peso de decidir desde arriba y por qué liderar a otros empieza por liderarse a uno mismo.</p><div class="ficha">Alta gerencia · keynote ejecutivo</div></div>
+      </article>
+      <article class="prog rv rv-d2" data-t="conferencia">
+        <div class="foto"><img src="img/escena-conf4.jpg" alt="Rebe Bustamante en conferencia con micrófono" loading="lazy" style="object-position:center 20%"><span class="n">06</span><span class="tipo">Conferencia</span></div>
+        <div class="cuerpo"><h3>No sobreviviste para vivir pequeño</h3><p>Nace de «Bendito Desierto»: convierte lo vivido en criterio para liderar, decidir y servir mejor, en la empresa y en la vida.</p><div class="ficha">Abierta o corporativa · desde el libro</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EN ESCENA ============ -->
+<section class="escena" id="escena">
+  <div class="wrap">
+    <div class="etiqueta rv">En escena</div>
+    <h2 class="rv rv-d1" style="margin-top:18px;max-width:16ch">Del escenario a la <em class="oro-i">sala de juntas.</em></h2>
+  </div>
+  <div class="galeria"><div class="pista" id="pistaGaleria"></div></div>
+  <div class="wrap">
+    <div class="medios">
+      <div class="medio rv"><small>Podcast</small><h4>«Entre Llamadas y Abrazos»</h4></div>
+      <div class="medio rv rv-d1"><small>Programa de TV</small><h4>«Panorama RH — Recursos Humanos TV»</h4></div>
+      <div class="medio rv rv-d2"><small>Acreditación</small><h4>International Coaching &amp; Speaker Federation · Leader/Master Speaker</h4></div>
+      <div class="medio rv rv-d3"><small>Gremio</small><h4>Directiva de la Asociación Costarricense de Gestores de RH (2015–2017)</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FRASE ============ -->
+<section class="frase-grande">
+  <div class="wrap">
+    <blockquote id="fraseGrande">Ningún resultado vale la pérdida de humanidad.</blockquote>
+    <cite>Rebe Bustamante</cite>
+  </div>
+</section>
+
+<!-- ============ 6. CONTACTO ============ -->
+<section class="contacto sec" id="contacto">
+  <div class="wrap">
+    <div class="caja rv">
+      <div class="foto mascara"><img src="img/rebe-retrato.jpg" alt="Rebe Bustamante" loading="lazy"></div>
+      <div class="txt">
+        <div class="etiqueta">Conversemos</div>
+        <h2>El próximo desafío de su empresa <em class="oro-i">empieza con una conversación.</em></h2>
+        <ul class="preguntas">
+          <li>¿Dónde está hoy su organización?</li>
+          <li>¿Qué limita el desempeño de sus equipos?</li>
+          <li>¿Qué necesita cambiar para la siguiente etapa?</li>
+        </ul>
+        <div class="botones">
+          <a class="btn btn-navy magnet" id="btnWa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp <span class="flecha">→</span></a>
+          <a class="btn btn-linea magnet" href="mailto:rbustamante@gticr.net">Enviar un correo</a>
+        </div>
+        <p class="datos">WhatsApp <a href="#" class="waTxt">+506 8751-7643</a> · <a href="mailto:rbustamante@gticr.net">rbustamante@gticr.net</a> · San José, Costa Rica</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="arriba">
+      <div><img class="logo" src="img/logo-rebe.png" alt="Rebe B"><p class="lema">«Las personas no son recursos, son universos.»</p></div>
+      <div><h5>Navegar</h5><ul><li><a href="#libro">Bendito Desierto</a></li><li><a href="#lo-que-hace">Lo que hace</a></li><li><a href="#programas">Programas</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+      <div><h5>Su ecosistema</h5><ul><li><a href="https://gticr.net" target="_blank" rel="noopener">GTI · Gestionadora de Talento Integral</a></li><li><a href="https://psicowebcr.com" target="_blank" rel="noopener">Psicoweb Costa Rica</a></li></ul></div>
+      <div><h5>Redes</h5><div class="redes">
+        <a href="https://www.linkedin.com/in/rebe-bustamante-%F0%9F%87%A8%F0%9F%87%B7-a7463952" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
+        <a href="https://instagram.com/rebe_bustamante_speaker" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/people/Rebe-Bustamante-Conferencista/61589663987737/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.3C16.7 2.2 15.6 2 14.4 2 11.8 2 10 3.6 10 6.5v2H7.3v3.6H10V22h4v-9.9h2.9l.5-3.6z"/></svg></a>
+        <a href="#" class="waTxt" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+      </div></div>
+    </div>
+    <div class="abajo"><span>© 2026 Rebe Bustamante · San José, Costa Rica</span><span>Sitio por UNONUEVECR</span></div>
+  </div>
+</footer>
+
+<a class="wa-flota waTxt" id="waFlota" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+
+<script>
+/* ===== Ajustes (cambiar aquí al pasar a rebebcr.com) ===== */
+const AJUSTES = {
+  whatsapp: "50687517643",                       // Rebe · +506 8751-7643 (pedido de Gerson, 28-oct)
+  mensajeWa: "Hola Rebe, vengo de su sitio web y quisiera conversar sobre mi empresa.",
+  // Webhook de n8n para la lista de espera del libro. VACÍO = modo demo: no se envía nada a ningún lado.
+  listaEndpoint: ""
+};
+
+const $ = (s, c=document) => c.querySelector(s), $$ = (s, c=document) => [...c.querySelectorAll(s)];
+const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (location.search.includes("captura")){ document.documentElement.classList.add("captura"); document.body.classList.add("listo"); } // solo para capturas de revisión
+
+// precarga
+addEventListener("load", () => setTimeout(() => document.body.classList.add("listo"), reducido ? 0 : 900));
+setTimeout(() => document.body.classList.add("listo"), 3500);
+
+// WhatsApp
+const waUrl = `https://wa.me/${AJUSTES.whatsapp}?text=${encodeURIComponent(AJUSTES.mensajeWa)}`;
+$$("#btnWa, .waTxt").forEach(a => a.href = waUrl);
+
+// menú
+const panel = $("#panel");
+$("#abrirMenu").onclick = () => { panel.classList.add("abierto"); panel.setAttribute("aria-hidden","false"); };
+const cerrar = () => { panel.classList.remove("abierto"); panel.setAttribute("aria-hidden","true"); };
+$("#cerrarMenu").onclick = cerrar; $$("#panel a").forEach(a => a.onclick = cerrar);
+
+// nav sólida + progreso + parallax + wa flotante
+const nav = $("#nav"), prog = $(".progreso"), wa = $("#waFlota");
+const para = $$("[data-parallax]");
+let ticking = false;
+function alScroll(){
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  nav.classList.toggle("solida", y > 30);
+  prog.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  wa.classList.toggle("ver", y > innerHeight * .8);
+  if (!reducido && innerWidth >= 960) para.forEach(el => el.style.transform = `translateY(${y * parseFloat(el.dataset.parallax)}px)`);
+  ticking = false;
+}
+addEventListener("scroll", () => { if (!ticking){ requestAnimationFrame(alScroll); ticking = true; } }, {passive:true});
+alScroll();
+
+// el botón flotante no tapa el formulario de reserva
+new IntersectionObserver(es => wa.classList.toggle("en-reserva", es[0].isIntersecting), {rootMargin:"-20% 0px -20% 0px"}).observe($("#reservar"));
+
+// apariciones
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.14, rootMargin:"0px 0px -6% 0px"});
+$$(".rv, .mascara, .verbo").forEach(el => io.observe(el));
+
+// contadores
+const ioN = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return; ioN.unobserve(e.target);
+  const el = e.target, fin = +el.dataset.n, t0 = performance.now(), dur = reducido ? 0 : 1800;
+  const paso = t => { const p = dur ? Math.min(1, (t - t0) / dur) : 1; el.textContent = Math.round(fin * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(paso); };
+  requestAnimationFrame(paso);
+}), {threshold:.6});
+$$(".contar").forEach(el => ioN.observe(el));
+
+// Ruta M.A.R.I.P.O.S.A.
+const RUTA = [
+  ["M","Mirar el desierto","Reconocer los dolores que se cargan."],
+  ["A","Aceptar la herida","No negar que duele."],
+  ["R","Reconocer la máscara","La versión que se construyó para sobrevivir."],
+  ["I","Identificar el mensaje que creyó","Qué mentira empezó a gobernar la identidad."],
+  ["P","Ponerle nombre al proceso","Resignificar la historia con más conciencia."],
+  ["O","Ordenar lo que debe soltar","Escribir lo que ya no puede seguir atrapado adentro."],
+  ["S","Soltar sin negar la historia","Honrar lo vivido sin que siga decidiendo."],
+  ["A","Alzar las alas","La identidad, el propósito y la responsabilidad que nacen después."]
+];
+const letras = $("#letras"), pasoEl = $("#paso");
+let auto, idx = 0;
+function mostrar(i){
+  idx = i; $$("#letras button").forEach((b,j) => b.classList.toggle("activa", j === i));
+  pasoEl.innerHTML = `<b>${RUTA[i][1]}</b>${RUTA[i][2]}`;
+}
+RUTA.forEach((r,i) => { const b = document.createElement("button"); b.type = "button"; b.textContent = r[0]; b.setAttribute("aria-label", r[1]);
+  b.onmouseenter = b.onclick = () => { clearInterval(auto); mostrar(i); }; letras.appendChild(b); });
+mostrar(0);
+if (!reducido) auto = setInterval(() => mostrar((idx + 1) % RUTA.length), 2600);
+
+// libro: inclinación con el mouse / el giroscopio
+const esc = $("#escenaLibro"), libro = $("#libro3d");
+if (!reducido){
+  esc.addEventListener("pointermove", e => { const r = esc.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    libro.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 12}deg)`; });
+  esc.addEventListener("pointerleave", () => libro.style.transform = "");
+}
+// polvo dorado
+const polvo = $("#polvo");
+if (!reducido) for (let i = 0; i < 26; i++){ const p = document.createElement("i");
+  p.style.left = Math.random()*100 + "%"; p.style.top = 40 + Math.random()*60 + "%";
+  p.style.animationDuration = 7 + Math.random()*9 + "s"; p.style.animationDelay = -Math.random()*12 + "s";
+  const s = 2 + Math.random()*4; p.style.width = p.style.height = s + "px"; polvo.appendChild(p); }
+
+// lista de espera (se muestra solo cuando esté conectada)
+if (AJUSTES.listaEndpoint) $("#listaEspera").hidden = false;
+const form = $("#formLista"), caja = $("#listaEspera");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  if (form.sitio.value) return;                         // trampa para robots
+  const nombre = form.nombre.value.trim(), whats = form.whatsapp.value.replace(/[^\d+]/g,""), correo = form.correo.value.trim();
+  const ok = { nombre: nombre.length > 2, whatsapp: whats.replace(/\D/g,"").length >= 8, correo: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo) };
+  $$(".campo", form).forEach(c => c.classList.toggle("err", !ok[c.querySelector("input").name]));
+  if (!ok.nombre || !ok.whatsapp || !ok.correo) return;
+  const datos = { nombre, whatsapp: whats, correo, lista: "bendito-desierto", origen: location.hostname || "demo", fecha: new Date().toISOString() };
+  const btn = form.querySelector("button"); btn.disabled = true; btn.firstChild.textContent = "Enviando… ";
+  if (AJUSTES.listaEndpoint){
+    try { const r = await fetch(AJUSTES.listaEndpoint, { method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(datos) }); if (!r.ok) throw 0; }
+    catch { btn.disabled = false; btn.firstChild.textContent = "Intentar de nuevo "; return; }
+  } else {
+    $("#graciasTxt").textContent = "Demo: el formulario funciona, pero todavía no guarda los datos en ningún lado (falta conectarlo a n8n).";
+  }
+  caja.classList.add("enviada");
+});
+
+// logos (espacios para los que Rebe autorice)
+const pl = $("#pistaLogos");
+if (pl) for (let k = 0; k < 2; k++) for (let i = 1; i <= 8; i++){ const d = document.createElement("div"); d.className = "logo-slot"; d.textContent = `Logo de empresa ${i}`; pl.appendChild(d); }
+
+// galería
+const FOTOS = [["escena-sala.jpg","Rebe Bustamante en conferencia ante un auditorio"],["escena-micro.jpg","Rebe Bustamante en una charla"],["publico-salon.jpg","Público en un evento corporativo"],["medios-tv.jpg","Rebe Bustamante en un set de televisión"],["escena-podio.jpg","Rebe Bustamante en el podio"],["medios-firma.jpg","Rebe Bustamante en una firma institucional"],["rebe-rosa.jpg","Retrato de Rebe Bustamante"],["publico-mesa.jpg","Equipos en una capacitación"],["medios-reconoce.jpg","Rebe Bustamante recibiendo un reconocimiento"]];
+const pg = $("#pistaGaleria");
+for (let k = 0; k < 2; k++) FOTOS.forEach(([f,a]) => { const fig = document.createElement("figure"); fig.innerHTML = `<img src="img/${f}" alt="${k ? "" : a}" loading="lazy">`; pg.appendChild(fig); });
+
+// frase palabra por palabra
+const fr = $("#fraseGrande");
+fr.innerHTML = fr.textContent.split(" ").map(w => `<span class="pal">${w}</span>`).join(" ");
+const pals = $$(".pal", fr);
+function iluminar(){ const r = fr.getBoundingClientRect(); const p = Math.min(1, Math.max(0, (innerHeight * .85 - r.top) / (innerHeight * .55)));
+  pals.forEach((s,i) => s.classList.toggle("on", reducido || i < Math.ceil(p * pals.length))); }
+addEventListener("scroll", () => requestAnimationFrame(iluminar), {passive:true}); iluminar();
+
+// filtros de programas
+$$("#filtros button").forEach(b => b.onclick = () => {
+  $$("#filtros button").forEach(x => x.classList.toggle("activo", x === b));
+  $$(".prog").forEach(p => p.classList.toggle("fuera", b.dataset.f !== "todos" && p.dataset.t !== b.dataset.f));
+});
+
+// botones magnéticos (solo con mouse)
+if (matchMedia("(hover:hover) and (pointer:fine)").matches && !reducido)
+  $$(".magnet").forEach(m => { m.addEventListener("pointermove", e => { const r = m.getBoundingClientRect();
+    m.style.transform = `translate(${(e.clientX - r.left - r.width/2) * .18}px, ${(e.clientY - r.top - r.height/2) * .28}px)`; });
+    m.addEventListener("pointerleave", () => m.style.transform = ""); });
+</script>
+<script>
+(function () { // lanzamiento: reservas, libro 3D y lector
+
+// ── Ajustes del evento: la HORA se pone aquí cuando esté confirmada (p. ej. '7:00 p. m.') ──
+const EVENTO = {
+  hora: '',
+  endpoint: 'https://n8n-unonueve-n8n.i5i6e4.easypanel.host/webhook/rebe-lanzamiento',
+  whatsapp: '50687517643',
+  precio: 50,
+  cupo: 50,
+  waze: 'https://waze.com/ul/hd1u0wbfmz'
+};
+
+const $ = (id) => document.getElementById(id);
+let conInvitado = null;
+
+if (EVENTO.hora) {
+  $('horaDato').textContent = EVENTO.hora;
+  $('horaNota').textContent = 'Sábado 16 de enero';
+  $('horaHero').textContent = '2027 · ' + EVENTO.hora + ' · Casa Protocolo, Barrio Amón';
+}
+
+function api(datos) {
+  const cuerpo = new URLSearchParams({ data: JSON.stringify(datos) });
+  return fetch(EVENTO.endpoint, { method: 'POST', body: cuerpo }).then(r => r.json());
+}
+
+function pintarCupos(q) {
+  if (typeof q !== 'number') return;
+  if (q <= 0) {
+    $('form').hidden = true; $('agotado').style.display = 'block';
+    $('cupoHero').textContent = 'Cupo completo'; $('cupoForm').textContent = 'El cupo está completo.';
+    return;
+  }
+  const t = q <= 15 ? '¡Últimos ' + q + ' lugares!' : 'Quedan ' + q + ' de ' + EVENTO.cupo + ' lugares';
+  $('cupoHero').textContent = t; $('cupoForm').textContent = t + '. Una persona y su invitado por reserva.';
+}
+api({ accion: 'cupos' }).then(r => pintarCupos(r.quedan)).catch(() => {});
+
+function actualizarTotal() {
+  const n = conInvitado ? 2 : 1;
+  $('totalTxt').textContent = n === 1 ? '1 persona' : '2 personas (usted y su invitado)';
+  $('totalMonto').textContent = '$' + (n * EVENTO.precio);
+}
+document.querySelectorAll('[data-inv]').forEach(b => b.addEventListener('click', () => {
+  conInvitado = b.dataset.inv === 'si';
+  document.querySelectorAll('[data-inv]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  $('pregInv').classList.remove('err');
+  $('campoInv').hidden = !conInvitado;
+  if (conInvitado) $('invitado').focus();
+  actualizarTotal();
+}));
+
+const tel = $('telefono');
+tel.addEventListener('input', () => {
+  const d = tel.value.replace(/\D/g, '').replace(/^506/, '').slice(0, 8);
+  tel.value = d.length > 4 ? d.slice(0, 4) + '-' + d.slice(4) : d;
+});
+
+function aviso(t) { const m = $('msg'); m.textContent = t; m.classList.add('ver'); m.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+const dosPalabras = (s) => s.trim().split(/\s+/).filter(w => w.length > 1).length >= 2;
+
+const ERRORES = {
+  nombre: 'Escriba su nombre y al menos un apellido.',
+  telefono: 'Revise el número de WhatsApp: deben ser 8 dígitos.',
+  correo: 'Revise el correo electrónico (o déjelo en blanco).',
+  invitado: 'Escriba el nombre y al menos un apellido de su invitado.',
+  telefono_repetido: 'Ya hay una reserva con este número de WhatsApp. Si necesita cambiar algo, escríbanos al 8751-7643.',
+  nombre_repetido: 'Ya hay una reserva a este nombre. Si necesita cambiar algo, escríbanos al 8751-7643.',
+  invitado_repetido: 'Su invitado ya aparece en otra reserva. Si es un error, escríbanos al 8751-7643.'
+};
+
+$('form').addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  $('msg').classList.remove('ver');
+  ['nombre', 'telefono', 'correo', 'invitado'].forEach(i => $(i).classList.remove('err'));
+  const nombre = $('nombre').value.trim(), telefono = tel.value.replace(/\D/g, ''), correo = $('correo').value.trim(), invitado = $('invitado').value.trim();
+  if (!dosPalabras(nombre)) { $('nombre').classList.add('err'); return aviso(ERRORES.nombre); }
+  if (telefono.length !== 8) { tel.classList.add('err'); return aviso(ERRORES.telefono); }
+  if (correo && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo)) { $('correo').classList.add('err'); return aviso(ERRORES.correo); }
+  if (conInvitado === null) { $('pregInv').classList.add('err'); return aviso('Díganos si va con un invitado.'); }
+  if (conInvitado && !dosPalabras(invitado)) { $('invitado').classList.add('err'); return aviso(ERRORES.invitado); }
+  const btn = $('enviar'); btn.disabled = true; btn.textContent = 'Reservando…';
+  api({ nombre, telefono, correo, conInvitado, invitado: conInvitado ? invitado : '', trampa: $('sitio').value })
+    .then(r => {
+      if (!r.ok) {
+        if (r.error === 'lleno') {
+          if (r.quedan > 0) return aviso('Solo queda ' + r.quedan + ' lugar. Reserve sin invitado o escríbanos al 8751-7643.');
+          return pintarCupos(0);
+        }
+        return aviso(ERRORES[r.error] || 'No se pudo guardar la reserva. Intente de nuevo o escríbanos al 8751-7643.');
+      }
+      const n = r.personas || (conInvitado ? 2 : 1), total = r.total || n * EVENTO.precio;
+      const filas = [['Reserva', '#' + r.id], ['A nombre de', nombre]];
+      if (conInvitado) filas.push(['Invitado', invitado]);
+      filas.push(['Personas', String(n)], ['Total', '$' + total], ['Cuándo', 'Sábado 16 de enero de 2027' + (EVENTO.hora ? ', ' + EVENTO.hora : '')], ['Dónde', 'Casa Protocolo, Barrio Amón']);
+      $('resumen').replaceChildren(...filas.map(([k, v]) => { const d = document.createElement('div'); const b = document.createElement('b'); b.textContent = k + ': '; d.append(b, v); return d; }));
+      const texto = 'Hola, Rebe. Acabo de reservar para el lanzamiento de Bendito Desierto (sábado 16 de enero, Casa Protocolo).\n\n' +
+        'Reserva #' + r.id + '\nNombre: ' + nombre + (conInvitado ? '\nInvitado: ' + invitado : '') + '\nPersonas: ' + n + '\nTotal: $' + total +
+        '\n\nQuedo pendiente de los datos para el pago. ¡Gracias!';
+      $('lzBtnWa').href = 'https://wa.me/' + EVENTO.whatsapp + '?text=' + encodeURIComponent(texto);
+      $('form').hidden = true; $('listo').style.display = 'block';
+      $('listo').scrollIntoView({ block: 'start', behavior: 'smooth' });
+      pintarCupos(r.quedan);
+      if ($('agotado').style.display === 'block') { $('agotado').style.display = 'none'; }
+    })
+    .catch(() => aviso('No hay conexión en este momento. Intente de nuevo o escríbanos al 8751-7643.'))
+    .finally(() => { btn.disabled = false; btn.textContent = 'Reservar mi lugar'; });
+});
+
+// ═════════ Libro 3D: girar arrastrando ═════════
+(function () {
+  const esc = $('escenario'), libro = $('lzLibro');
+  let ry = -32, rx = 4, vy = 0, arr = null, objetivo = null, ultimo = 0;
+  function medir() {
+    const ancho = esc.clientWidth;
+    const bw = Math.min(ancho * 0.78, window.innerWidth < 640 ? 132 : 250);
+    esc.style.setProperty('--bw', bw + 'px'); esc.style.setProperty('--bh', (bw * 1750 / 1129) + 'px');
+  }
+  medir(); addEventListener('resize', medir);
+  function pintar() { libro.style.transform = 'rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)'; }
+  function marcar(v) { document.querySelectorAll('[data-vista]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vista === v))); }
+  function vistaActual() { const a = ((ry % 360) + 360) % 360; return a > 135 && a < 225 ? 'contra' : (a > 45 && a <= 135 ? 'lomo' : 'portada'); }
+  function cuadro() {
+    if (arr === null) {
+      if (objetivo !== null) {
+        const d = objetivo - ry; ry += d * 0.12; rx += (4 - rx) * 0.12;
+        if (Math.abs(d) < 0.15) { ry = objetivo; objetivo = null; }
+      } else if (Math.abs(vy) > 0.02) { ry += vy; vy *= 0.94; }
+      else { rx += (4 - rx) * 0.08; }
+    }
+    pintar(); marcar(vistaActual()); requestAnimationFrame(cuadro);
+  }
+  esc.addEventListener('pointerdown', (e) => { arr = { x: e.clientX, y: e.clientY, ry, rx }; objetivo = null; vy = 0; ultimo = e.clientX; esc.setPointerCapture(e.pointerId); esc.classList.add('arrastrando'); });
+  esc.addEventListener('pointermove', (e) => {
+    if (!arr) return;
+    ry = arr.ry + (e.clientX - arr.x) * 0.55; rx = Math.max(-18, Math.min(18, arr.rx - (e.clientY - arr.y) * 0.25));
+    vy = (e.clientX - ultimo) * 0.55; ultimo = e.clientX;
+  });
+  const soltar = () => { if (!arr) return; arr = null; esc.classList.remove('arrastrando'); };
+  esc.addEventListener('pointerup', soltar); esc.addEventListener('pointercancel', soltar);
+  const A = { portada: -24, lomo: 62, contra: 180 };
+  document.querySelectorAll('[data-vista]').forEach(b => b.addEventListener('click', () => {
+    let t = A[b.dataset.vista]; while (t - ry > 180) t -= 360; while (ry - t > 180) t += 360; objetivo = t; vy = 0;
+  }));
+  // entrada: un giro corto que muestra que es un libro de verdad, y queda quieto
+  ry = -150; objetivo = -24; pintar(); requestAnimationFrame(cuadro);
+})();
+
+// ═════════ Lector: las primeras páginas (Introducción, textual) ═════════
+(function () {
+  const INTRO = ["Este libro no viene a contarte mi historia como quien abre una vitrina limpia para exhibir el dolor ajeno. Tampoco pretende ser un manual frío ni un montón de frases bonitas para sentirte bien un rato. Lo que quiero es invitarte a mirar tu propia vida de frente, sin disfraces y sin anestesia.", "Durante años fui la persona que podía con todo. Resolvía rápido, lideraba con una eficiencia que muchos admiraban y sonreía como si nada me pesara. Nadie se imaginaba el desorden que yo intentaba tapar. Aprendí a funcionar tan bien hacia afuera que apagué mi propia voz por dentro. Me convencí de que el rechazo de mi origen, la maleta invisible de mis despedidas y el miedo a no ser suficiente eran capítulos que debía enterrar en silencio para ganarme el derecho a pertenecer.", "Hasta que la vida me detuvo. Porque las personas no siempre se quiebran por ser débiles; a veces se quiebran porque llevan demasiado tiempo siendo fuertes sin descanso.", "Bendito Desierto nace de ese rompimiento. Nace de entender, con lágrimas y rendición, que no toda sequedad viene a destruirnos. Hay temporadas áridas que llegan para quitarnos las máscaras y bajarnos el orgullo. En ellas aprendemos que las alas verdaderas no se improvisan en la comodidad. Se forman bajo presión y en secreto, dentro del capullo de eso que tantas veces llamamos crisis.", "Las páginas que tienes en tus manos son una ruta honesta para quienes se cansaron de aparentar que sostienen el mundo mientras su propia alma suplica un respiro. Juntos haremos el recorrido que llamo la Ruta M.A.R.I.P.O.S.A.: empieza por mirar de frente el propio desierto, pasa por soltar lo que pesa y termina cuando te atreves a alzar las alas desde quien realmente eres.", "Escribí estas páginas pensando en muchas personas a la vez. En quienes están en la primera línea de la gestión humana; en gerentes, supervisores, directores y dueños de empresa de cualquier industria; en madres y padres que sostienen una casa. Y en cualquiera que se reconozca en esta frase: paso la vida intentando ser fuerte para todos, mientras por dentro me estoy quebrando; aprendí a sobrevivir, pero nunca aprendí a sentirme suficiente. Si esa frase te tocó, este libro es para ti.", "Cada capítulo tiene cuatro momentos. Primero, un tramo de mi historia, contado con lo que durante años no me atreví a decir. Después, una sección llamada “Líderes en el Desierto”, con la vida de hombres y mujeres que atravesaron su propio desierto antes de dejar huella. Luego, un ejercicio para que la historia deje de ser mía y empiece a ser tuya. Y por último, una parada en la Ruta M.A.R.I.P.O.S.A., para que sepas en qué punto del camino vas. Al final encontrarás el mapa completo de la ruta y tu primer paso para recorrerla. Te recomiendo leer con un cuaderno al lado. Este libro no termina en su última página; termina en lo que tú escribas en la tuya.", "Si buscas un permiso sofisticado para seguir viviendo a medias, cierra este libro ahora mismo; te va a incomodar. Pero si sientes que algo muy adentro de ti está pidiendo a gritos un cambio, llegaste al lugar correcto. Descalza tus pies, quítate la armadura y prepárate. Estás a punto de descubrir que el vacío que tanto has evitado es, en realidad, el inicio de tu victoria."];
+  const lector = $('lector'), abierto = $('abierto'), mesa = $('mesa');
+  let paginas = [], hojas = 2, actual = 0, girando = false;
+
+  function tamano() {
+    hojas = innerWidth >= 900 ? 2 : 1;
+    const altoDisp = mesa.clientHeight - 12, anchoDisp = Math.min(mesa.clientWidth, 1100) - 12;
+    const pw = Math.max(220, Math.floor(Math.min(anchoDisp / hojas, altoDisp * 1129 / 1750)));
+    lector.style.setProperty('--pw', pw + 'px'); lector.style.setProperty('--ph', Math.floor(pw * 1750 / 1129) + 'px'); lector.style.setProperty('--hojas', hojas);
+  }
+  // Reparte los párrafos en páginas midiendo con una página oculta del mismo tamaño.
+  function paginar() {
+    const med = document.createElement('div'); med.className = 'pagina'; med.style.cssText = 'position:absolute;left:-9999px;top:0;visibility:hidden';
+    lector.append(med);
+    const cabe = (h) => { med.innerHTML = h + '<div class="folio">0</div>'; return med.scrollHeight <= med.clientHeight + 1; };
+    const res = ['<div class="t1">Bendito<br>Desierto</div><div class="t2">El dolor que casi me destruyó fue el mismo que me enseñó a volar</div><div class="t3">REBE BUSTAMANTE</div>'];
+    let html = '<h4>Introducción</h4><div class="orn">· · ·</div>';
+    INTRO.forEach(par => {
+      let palabras = par.split(' '), sigue = false;
+      while (palabras.length) {
+        const abre = sigue ? '<p style="text-indent:0">' : '<p>';
+        if (cabe(html + abre + palabras.join(' ') + '</p>')) { html += abre + palabras.join(' ') + '</p>'; break; }
+        let n = 0;
+        while (n < palabras.length && cabe(html + abre + palabras.slice(0, n + 1).join(' ') + '</p>')) n++;
+        if (n > 0) html += abre + palabras.slice(0, n).join(' ') + '</p>';
+        res.push(html); html = ''; palabras = palabras.slice(n); sigue = n > 0 || sigue;
+      }
+    });
+    if (html) res.push(html);
+    res.push('<div class="orn">· · ·</div><div class="t1">La historia continúa…</div><p style="text-indent:0;text-align:center">Doce capítulos, doce «Líderes en el Desierto» y la Ruta M.A.R.I.P.O.S.A.</p><p style="text-indent:0;text-align:center"><b>Lanzamiento oficial:<br>sábado 16 de enero de 2027</b></p><a href="#reservar" class="ir-reservar">Reservar mi lugar</a>');
+    med.remove();
+    return res;
+  }
+  function pag(i, lado) {
+    const d = document.createElement('div');
+    d.className = 'pagina ' + lado;
+    if (i < 0 || i >= paginas.length) { d.style.background = 'transparent'; d.style.boxShadow = 'none'; return d; }
+    if (i === 0) d.classList.add('portadilla');
+    if (i === paginas.length - 1) d.classList.add('fin');
+    d.innerHTML = paginas[i] + (i > 0 && i < paginas.length - 1 ? '<div class="folio">' + i + '</div>' : '');
+    d.querySelectorAll('.ir-reservar').forEach(x => x.addEventListener('click', cerrar));
+    return d;
+  }
+  const papel = (lado) => { const d = document.createElement('div'); d.className = 'pagina ' + lado; return d; };
+  const puedeSig = () => actual + 1 < paginas.length;
+  function pintar() {
+    abierto.replaceChildren();
+    if (hojas === 2) abierto.append(pag(actual - 1, 'izq'), pag(actual, 'der'));
+    else abierto.append(pag(actual, 'der'));
+    const t = paginas.length;
+    $('folio').textContent = hojas === 2 ? (actual === 0 ? 'Portadilla' : 'Págs. ' + (actual - 1 || 1) + '–' + Math.min(actual, t - 1)) : 'Página ' + (actual + 1) + ' de ' + t;
+    $('ant').disabled = actual === 0; $('sig').disabled = !puedeSig();
+  }
+  function pasar(dir) {
+    if (girando || (dir > 0 && !puedeSig()) || (dir < 0 && actual === 0)) return;
+    girando = true;
+    const nuevo = Math.max(0, actual + dir * hojas);
+    const hoja = document.createElement('div'); hoja.className = 'hoja'; hoja.style.left = hojas === 2 ? 'var(--pw)' : '0';
+    let frente, dorso;
+    if (dir > 0) {
+      frente = pag(actual, 'der'); dorso = hojas === 2 ? pag(actual + 1, 'izq') : papel('izq');
+      abierto.querySelector('.pagina.der').replaceWith(pag(hojas === 2 ? actual + 2 : actual + 1, 'der'));
+    } else {
+      frente = pag(hojas === 2 ? nuevo : nuevo, 'der'); dorso = hojas === 2 ? pag(actual - 1, 'izq') : papel('izq');
+      hoja.classList.add('vuelta');
+      if (hojas === 2) abierto.querySelector('.pagina.izq').replaceWith(pag(nuevo - 1, 'izq'));
+    }
+    dorso.classList.add('reverso'); hoja.append(frente, dorso); abierto.append(hoja);
+    hoja.getBoundingClientRect();
+    if (dir > 0) hoja.classList.add('vuelta'); else hoja.classList.remove('vuelta');
+    setTimeout(() => { actual = nuevo; girando = false; pintar(); }, 930);
+  }
+  function abrir() {
+    lector.hidden = false; document.body.style.overflow = 'hidden';
+    tamano(); paginas = paginar(); actual = 0; pintar(); $('cerrarLector').focus();
+  }
+  function cerrar() { lector.hidden = true; document.body.style.overflow = ''; }
+  $('abrirLector').addEventListener('click', abrir);
+  $('cerrarLector').addEventListener('click', cerrar);
+  $('sig').addEventListener('click', () => pasar(1));
+  $('ant').addEventListener('click', () => pasar(-1));
+  addEventListener('keydown', (e) => { if (lector.hidden) return; if (e.key === 'Escape') cerrar(); if (e.key === 'ArrowRight') pasar(1); if (e.key === 'ArrowLeft') pasar(-1); });
+  let x0 = null;
+  mesa.addEventListener('pointerdown', (e) => { x0 = e.clientX; });
+  mesa.addEventListener('pointerup', (e) => { if (x0 === null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 40) pasar(dx < 0 ? 1 : -1); });
+  let rt; addEventListener('resize', () => { if (lector.hidden) return; clearTimeout(rt); rt = setTimeout(() => { tamano(); paginas = paginar(); actual = Math.min(actual, paginas.length - 1); if (hojas === 2 && actual % 2) actual++; pintar(); }, 200); });
+})();
+
+})();
+</script>
+</body>
+</html>

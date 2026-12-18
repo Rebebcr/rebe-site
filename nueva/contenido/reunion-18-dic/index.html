@@ -58,14 +58,22 @@ td b{color:var(--azul)}
 .links li{list-style:none;padding:11px 0;border-bottom:1px solid var(--linea);font-size:16px;display:flex;justify-content:space-between;gap:20px}
 .links li span{color:var(--gris);font-size:14.5px}
 .links a{font-weight:700;text-decoration:none}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 18px;margin-top:20px}
+.vids figure{margin:0}
+.vids img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block;box-shadow:0 4px 14px rgba(13,34,64,.16)}
+.vids figcaption{font-size:14.5px;line-height:1.3;margin-top:8px;color:#2B3D57}
+.vids figcaption b{color:var(--azul);font-weight:800}
+.vids figcaption span{color:var(--oro2);font-weight:800;margin-right:6px}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.cab .btn{margin:0 0 8px}
 /* Portada */
 .portada{padding:0}
 .portada::before{display:none}
 .portada .izq{position:absolute;left:0;top:0;bottom:0;width:760px;padding:70px 72px;display:flex;flex-direction:column}
 .portada .izq::before{content:"";width:64px;height:5px;background:var(--oro);margin-bottom:34px}
-.portada h1{font-size:76px;margin:14px 0 22px}
-.portada .lista{margin-top:auto;display:grid;gap:12px}
-.portada .lista div{display:flex;gap:16px;align-items:baseline;font-size:19px;font-weight:600}
+.portada h1{font-size:70px;margin:10px 0 14px}
+.portada .lista{margin-top:auto;display:grid;gap:6px}
+.portada .lista div{display:flex;gap:16px;align-items:baseline;font-size:17.5px;font-weight:600}
 .portada .lista span{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--oro2);font-weight:700;width:30px}
 .portada .der{position:absolute;right:0;top:0;bottom:0;width:520px;background:linear-gradient(180deg,var(--azulc),#fff);overflow:hidden}
 .portada .der img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:96%}
@@ -97,14 +105,33 @@ body.pres{background:#fff}
     <h1>Lo que estamos<br>construyendo<br><em>para 2027</em></h1>
     <p class="bajada" style="margin:0">Reunión de seguimiento · viernes 18 de diciembre de 2026</p>
     <div class="lista">
-      <div><span>1</span>Organizar los talleres del año</div>
-      <div><span>2</span>Buscarle charlas y medios para su marca personal</div>
-      <div><span>3</span>Ordenar el contenido mes a mes para hacer campañas</div>
-      <div><span>4</span>Pauta: lo que aprendimos con pruebas de $20</div>
-      <div><span>5</span>El lanzamiento del 16 de enero, minuto a minuto</div>
+      <div><span>1</span>Los videos del lanzamiento: lo que ya está listo</div>
+      <div><span>2</span>Organizar los talleres del año</div>
+      <div><span>3</span>Buscarle charlas y medios para su marca personal</div>
+      <div><span>4</span>Ordenar el contenido mes a mes para hacer campañas</div>
+      <div><span>5</span>Pauta: lo que aprendimos con pruebas de $20</div>
+      <div><span>6</span>El lanzamiento del 16 de enero, minuto a minuto</div>
     </div>
   </div>
   <div class="der"><img src="img/rebe-portada-3585.webp" alt=""></div>
+</section>
+
+<!-- 2 · Lo que ya está listo para el lanzamiento -->
+<section class="s">
+  <div class="cab">
+    <div><div class="eti">Sábado 16 de enero · ya está listo</div>
+    <h2 style="margin:0">Los videos <em>del lanzamiento</em></h2></div>
+    <div><a class="btn" href="https://drive.google.com/drive/folders/1EG4SFEuCz0Fcyapdc-XKFRT7B9sggCbx" target="_blank">Abrir la carpeta con todo</a><a class="btn cl" href="../evento-16-ene/" target="_blank">Minuto a minuto</a></div>
+  </div>
+  <div class="vids">
+    <figure><img src="img/ev-cuenta.jpg" alt="Cuenta regresiva"><figcaption><span>6:58</span><b>Cuenta regresiva</b> · 2 min, con música</figcaption></figure>
+    <figure><img src="img/ev-apertura.jpg" alt="Video de apertura de Rebe"><figcaption><span>7:00</span><b>Video de apertura de Rebe</b> · 1:16</figcaption></figure>
+    <figure><img src="img/ev-opening.jpg" alt="Opening «Bendito Desierto»"><figcaption><span>7:01</span><b>Opening «Bendito Desierto»</b> · 1:17, voz y música de cine</figcaption></figure>
+    <figure><img src="img/ev-bio.jpg" alt="Biografía de Rebe en video"><figcaption><span>7:05</span><b>Biografía de Rebe en video</b> · 1:37, con la misma voz</figcaption></figure>
+    <figure><img src="img/ev-capitulo.jpg" alt="Una pantalla por capítulo"><figcaption><span>7:51</span><b>Una pantalla por capítulo</b> · 12 de 15 s, en bucle</figcaption></figure>
+    <figure><img src="img/ev-ruta.jpg" alt="Ruta M.A.R.I.P.O.S.A"><figcaption><span>7:51</span><b>Ruta M.A.R.I.P.O.S.A</b> · 15 s: los 8 pasos, uno por uno</figcaption></figure>
+  </div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · En la carpeta: videos en orden de la noche, salvapantallas, láminas y el minuto a minuto en PDF</span><span>2</span></div>
 </section>
 
 <!-- 2 · La idea -->
@@ -124,7 +151,7 @@ body.pres{background:#fff}
     <div class="card"><h3>Bolsa de talento GTI</h3><p>Quien asiste a un taller puede entrar a la bolsa, con permiso escrito (Ley 8968). A la persona no se le cobra.</p></div>
     <div class="card"><h3>El libro, aparte</h3><p>Bendito Desierto tiene sus propias piezas. En los talleres se recomienda al final, sin mezclarlo con la venta.</p></div>
   </div>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>2</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>3</span></div>
 </section>
 
 <!-- 3 · Talleres -->
@@ -141,7 +168,7 @@ body.pres{background:#fff}
       <ul><li>Para gerencias de RH, dueños y jefaturas</li><li>Desayuno de 3 h: 25-feb, 27-may, 26-ago, 28-oct (tentativo)</li><li>Demostración de Psicoweb: la 1.ª evaluación de cortesía</li><li><b>Es el que vende GTI y Psicoweb</b></li></ul></div>
   </div>
   <a class="btn" href="https://rebebcr.com/contenido/reunion-18-dic/taller-1-cuaderno.pdf" target="_blank">Cuaderno del Taller 1</a><a class="btn" href="https://rebebcr.com/contenido/reunion-18-dic/contratar-sin-adivinar-kit.pdf" target="_blank">Kit para empresas</a><a class="btn cl" href="https://docs.google.com/document/d/1ibfxTAb6DPRk1Zgp60mUKeB98e-DwDvEaUtXwZWQ69E/edit" target="_blank">Plan completo</a>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>3</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>4</span></div>
 </section>
 
 <!-- 4 · Calendario -->
@@ -161,7 +188,7 @@ body.pres{background:#fff}
     <tr><td><b>Octubre</b></td><td>Estrés y límites</td><td>Sáb 16: taller pago 2 · Jue 28: empresas 4</td></tr>
     <tr><td><b>Noviembre</b></td><td>Liderar sin el cargo</td><td>Jue 18: taller «Liderar sin tener el cargo»</td></tr>
   </table>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Junio y diciembre: solo contenido</span><span>4</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Junio y diciembre: solo contenido</span><span>5</span></div>
 </section>
 
 <!-- 5 · Charlas -->
@@ -178,7 +205,7 @@ body.pres{background:#fff}
   <p style="font-size:15px;line-height:1.5;color:#2B3D57">Ejemplos: Human Capital Trends (DCH Costa Rica) · Congreso y Expo Internacional de RH · Women Economic Forum Costa Rica · Congreso Internacional de Gestión Humana CIGEH 2027.</p>
   <a class="btn" href="https://rebebcr.com/contenido/oportunidades/" target="_blank">Ver las charlas</a>
   </div>
-  <div class="pie" style="right:500px"><span><b>Rebe Bustamante</b> · Usted marca cada una: sí, tal vez o no</span><span>5</span></div>
+  <div class="pie" style="right:500px"><span><b>Rebe Bustamante</b> · Usted marca cada una: sí, tal vez o no</span><span>6</span></div>
 </section>
 
 <!-- 6 · Medios -->
@@ -197,7 +224,7 @@ body.pres{background:#fff}
   <div class="card" style="background:#fff"><h3>3 cartas listas para enviar</h3><p>Sin Filtros (Visible CR) · Buen Día (Teletica) · Giros (Repretel). Falta su visto bueno y el contacto de producción de cada programa.</p></div>
   <a class="btn" href="https://rebebcr.com/contenido/medios/" target="_blank">Ver los medios</a>
   </div>
-  <div class="pie" style="right:500px"><span><b>Rebe Bustamante</b> · Se actualiza a las 7:25 a. m.</span><span>6</span></div>
+  <div class="pie" style="right:500px"><span><b>Rebe Bustamante</b> · Se actualiza a las 7:25 a. m.</span><span>7</span></div>
 </section>
 
 <!-- 7 · Contenido mes a mes -->
@@ -219,7 +246,7 @@ body.pres{background:#fff}
     <div><b>La semana del taller</b>Más presupuesto a la ganadora</div><i>→</i>
     <div><b>Después</b>Fotos, resultados y el siguiente paso</div>
   </div>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Rebe y GTI, lunes a viernes 7:30 a. m.</span><span>7</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Rebe y GTI, lunes a viernes 7:30 a. m.</span><span>8</span></div>
 </section>
 
 <!-- 8 · Pauta: resultados -->
@@ -245,7 +272,7 @@ body.pres{background:#fff}
       </div>
       <a class="btn cl" style="margin-top:14px" href="https://fb.me/2lcmPN2rMzswsNz" target="_blank">Ver el anuncio</a></div>
   </div>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Cifras de Meta Ads al 17-dic-2026</span><span>8</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Cifras de Meta Ads al 17-dic-2026</span><span>9</span></div>
 </section>
 
 <!-- 9 · Reels -->
@@ -260,7 +287,7 @@ body.pres{background:#fff}
       <ul><li>Que los reels salgan y etiqueten la página profesional «Rebe Bustamante · Conferencista» y su Instagram profesional</li><li>Revisar juntos, en su teléfono, qué cuenta aparece al publicar</li><li>Con eso, los reels entran en las mismas pruebas de $20 que ya funcionan en Facebook</li></ul></div>
   </div>
   <div class="card" style="margin-top:18px;background:#fff"><p><b>Lo que ya funciona:</b> en Facebook, las publicaciones normales sí se pautan. Las dos pruebas de la lámina anterior se hicieron así.</p></div>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>9</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>10</span></div>
 </section>
 
 <!-- 10 · Lanzamiento: minuto a minuto -->
@@ -278,7 +305,7 @@ body.pres{background:#fff}
     <tr><td><b>8:23</b></td><td>Cena</td><td>Casa Protocolo</td></tr>
     <tr><td><b>8:55</b></td><td>Networking, fotos y firma: cada persona recibe su libro · 9:10 despedida</td><td>Rebe y Melky</td></tr>
   </table>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Entrada ₡25.000 con cena y libro · hora propuesta</span><span>10</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Entrada ₡25.000 con cena y libro · hora propuesta</span><span>11</span></div>
 </section>
 
 <!-- 11 · Lanzamiento: lo técnico y el equipo -->
@@ -300,7 +327,7 @@ body.pres{background:#fff}
       <li>Fotógrafo y videógrafo · Melky · personal del lugar</li></ul></div>
   </div>
   <p class="bajada" style="margin:18px 0 0;font-size:16px">Pendiente: hora definitiva, equipo que pone Casa Protocolo, los dos invitados especiales, el menú y quién cubre cada rol. Documento completo: <a href="../evento-16-ene/" target="_blank">rebebcr.com/contenido/evento-16-ene</a></p>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Lanzamiento de «Bendito Desierto»</span><span>11</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Lanzamiento de «Bendito Desierto»</span><span>12</span></div>
 </section>
 
 <!-- 10 · Lo que necesitamos -->
@@ -320,7 +347,7 @@ body.pres{background:#fff}
     <li><b>Presupuesto de pauta</b> por mes para las campañas de cada taller</li>
   </ul>
   </div>
-  <div class="pie" style="right:430px"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>12</span></div>
+  <div class="pie" style="right:430px"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>13</span></div>
 </section>
 
 <!-- 11 · Enlaces -->
@@ -337,8 +364,9 @@ body.pres{background:#fff}
     <li><a href="https://fb.me/2lcmPN2rMzswsNz" target="_blank">Anuncio ganador de GTI: «la gente detrás de los números»</a><span>Facebook</span></li>
     <li><a href="https://rebebcr.com/lanzamiento/" target="_blank">Reservas del lanzamiento, 16 de enero</a><span>rebebcr.com/lanzamiento</span></li>
     <li><a href="https://rebebcr.com/contenido/evento-16-ene/" target="_blank">Minuto a minuto del lanzamiento</a><span>rebebcr.com/contenido/evento-16-ene</span></li>
+    <li><a href="https://drive.google.com/drive/folders/1EG4SFEuCz0Fcyapdc-XKFRT7B9sggCbx" target="_blank">Carpeta del lanzamiento: videos, salvapantallas, láminas y PDF</a><span>Google Drive</span></li>
   </ul>
-  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>13</span></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>14</span></div>
 </section>
 
 </div>

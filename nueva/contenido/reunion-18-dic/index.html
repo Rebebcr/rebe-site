@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reunión 18 de diciembre · Rebe Bustamante</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0D2240;--azul2:#1F4A85;--azulc:#E8EEF7;--suave:#F5F7FA;--oro:#C9A227;--oro2:#8A6F14;--gris:#5B6B82;--linea:#D9E1EC}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E9EDF3}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--azul);-webkit-font-smoothing:antialiased}
+a{color:var(--azul2)}
+.deck{display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 0 90px}
+.s{width:1280px;height:720px;background:#fff;position:relative;overflow:hidden;padding:56px 72px 64px;box-shadow:0 10px 40px rgba(13,34,64,.12);flex:none}
+.s::before{content:"";position:absolute;left:72px;top:0;width:64px;height:5px;background:var(--oro)}
+.pie{position:absolute;left:72px;right:72px;bottom:24px;display:flex;justify-content:space-between;font-size:12.5px;color:var(--gris);letter-spacing:.04em}
+.pie b{color:var(--azul);font-weight:700}
+.eti{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--oro2);font-weight:800;margin-bottom:12px}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;color:var(--azul);font-weight:700;line-height:1.02}
+h2{font-size:50px;margin-bottom:10px}
+h2 em,h1 em{font-style:italic;color:var(--azul2)}
+.bajada{font-size:19px;color:var(--gris);max-width:900px;line-height:1.45;margin-bottom:26px}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1fr 1fr}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--suave);border:1px solid var(--linea);border-radius:14px;padding:22px 22px 20px}
+.card h3{font-size:20px;font-weight:800;margin-bottom:4px;line-height:1.2}
+.card .tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--azul2);border-radius:20px;padding:4px 10px;margin-bottom:12px}
+.card .tag.oro{background:var(--oro2)}.card .tag.osc{background:var(--azul)}
+.card p,.card li{font-size:15px;line-height:1.45;color:#2B3D57}
+.card ul{list-style:none;margin-top:8px}
+.card li{padding-left:16px;position:relative;margin:5px 0}
+.card li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--oro)}
+.num{font-family:"Cormorant Garamond",serif;font-size:58px;font-weight:700;color:var(--azul2);line-height:1}
+.num small{font-size:24px}
+.lab{font-size:14px;color:var(--gris);margin-top:4px;line-height:1.35}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{background:var(--azul);color:#fff;text-align:left;padding:9px 12px;font-weight:700;font-size:13px;letter-spacing:.04em}
+td{padding:8px 12px;border-bottom:1px solid var(--linea);vertical-align:top;line-height:1.35}
+tr:nth-child(even) td{background:var(--suave)}
+td b{color:var(--azul)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--azul);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:11px 18px;border-radius:30px;margin:12px 10px 0 0}
+.btn.cl{background:#fff;color:var(--azul);border:1.5px solid var(--azul)}
+.btn::after{content:"↗";font-size:14px}
+.flujo{display:flex;align-items:stretch;gap:10px;margin-top:18px}
+.flujo div{flex:1;background:var(--azulc);border-radius:12px;padding:14px 14px;font-size:14.5px;line-height:1.35;font-weight:600}
+.flujo div b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--oro2);margin-bottom:4px}
+.flujo i{align-self:center;font-style:normal;color:var(--oro);font-size:22px;font-weight:800}
+.alerta{background:#FFF8E6;border:1.5px solid var(--oro);border-radius:14px;padding:22px 24px}
+.alerta h3{font-size:21px;margin-bottom:8px}
+.alerta p{font-size:16px;line-height:1.5;color:#3a3420}
+.foto{position:absolute;right:0;top:0;width:430px;height:720px;object-fit:cover}
+.chk li{list-style:none;padding:9px 0 9px 36px;position:relative;font-size:16.5px;line-height:1.4;border-bottom:1px solid var(--linea)}
+.chk li::before{content:"";position:absolute;left:4px;top:12px;width:18px;height:18px;border:2px solid var(--azul2);border-radius:5px}
+.chk li b{color:var(--azul)}
+.links li{list-style:none;padding:11px 0;border-bottom:1px solid var(--linea);font-size:16px;display:flex;justify-content:space-between;gap:20px}
+.links li span{color:var(--gris);font-size:14.5px}
+.links a{font-weight:700;text-decoration:none}
+/* Portada */
+.portada{padding:0}
+.portada::before{display:none}
+.portada .izq{position:absolute;left:0;top:0;bottom:0;width:760px;padding:70px 72px;display:flex;flex-direction:column}
+.portada .izq::before{content:"";width:64px;height:5px;background:var(--oro);margin-bottom:34px}
+.portada h1{font-size:76px;margin:14px 0 22px}
+.portada .lista{margin-top:auto;display:grid;gap:12px}
+.portada .lista div{display:flex;gap:16px;align-items:baseline;font-size:19px;font-weight:600}
+.portada .lista span{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--oro2);font-weight:700;width:30px}
+.portada .der{position:absolute;right:0;top:0;bottom:0;width:520px;background:linear-gradient(180deg,var(--azulc),#fff);overflow:hidden}
+.portada .der img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:96%}
+.logo{height:46px}
+/* Navegación en pantalla */
+.nav{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--azul);color:#fff;border-radius:30px;padding:8px 16px;font-size:13px;display:flex;gap:14px;align-items:center;z-index:9;box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.nav button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer;padding:0 6px}
+body.pres .deck{padding:0;gap:0;height:100vh;justify-content:center;overflow:hidden}
+body.pres .s{display:none;box-shadow:none;transform-origin:center center}
+body.pres .s.on{display:block}
+body.pres{background:#fff}
+@media print{
+  @page{size:1280px 720px;margin:0}
+  html,body{background:#fff}
+  .deck{padding:0;gap:0;display:block}
+  .s{box-shadow:none;page-break-after:always;break-after:page;display:block!important;transform:none!important}
+  .nav{display:none}
+}
+@media screen and (max-width:1300px){ body:not(.pres) .s{transform-origin:top center} }
+</style>
+</head>
+<body>
+<div class="deck">
+
+<!-- 1 · Portada -->
+<section class="s portada">
+  <div class="izq">
+    <img class="logo" src="img/logo-rebe.png" alt="Rebe Bustamante" style="align-self:flex-start">
+    <h1>Lo que estamos<br>construyendo<br><em>para 2027</em></h1>
+    <p class="bajada" style="margin:0">Reunión de seguimiento · viernes 18 de diciembre de 2026</p>
+    <div class="lista">
+      <div><span>1</span>Organizar los talleres del año</div>
+      <div><span>2</span>Buscarle charlas y medios para su marca personal</div>
+      <div><span>3</span>Ordenar el contenido mes a mes para hacer campañas</div>
+      <div><span>4</span>Pauta: lo que aprendimos con pruebas de $20</div>
+    </div>
+  </div>
+  <div class="der"><img src="img/rebe-portada-3585.webp" alt=""></div>
+</section>
+
+<!-- 2 · La idea -->
+<section class="s">
+  <div class="eti">La idea del año</div>
+  <h2>Un sistema, no publicaciones sueltas</h2>
+  <p class="bajada">Los talleres ponen el tema de cada mes. El contenido calienta a la gente para el taller, la pauta empuja lo que mejor funciona y los talleres llevan a las empresas, que es donde factura GTI y Psicoweb.</p>
+  <div class="flujo">
+    <div><b>Contenido</b>5 publicaciones por semana con el tema del mes</div><i>→</i>
+    <div><b>Pauta</b>Pruebas de $20 y más presupuesto a la ganadora</div><i>→</i>
+    <div><b>Taller gratis</b>«Jueves de Talento», cada 2 meses</div><i>→</i>
+    <div><b>Taller pago</b>₡20.000, dos veces al año</div><i>→</i>
+    <div><b>Empresas</b>«Contratar sin adivinar»: GTI + Psicoweb</div>
+  </div>
+  <div class="grid g3" style="margin-top:26px">
+    <div class="card"><h3>Charlas y medios</h3><p>Dos buscadores que cada mañana le traen congresos, convocatorias, radio, TV y podcasts donde usted encaja.</p></div>
+    <div class="card"><h3>Bolsa de talento GTI</h3><p>Quien asiste a un taller puede entrar a la bolsa, con permiso escrito (Ley 8968). A la persona no se le cobra.</p></div>
+    <div class="card"><h3>El libro, aparte</h3><p>Bendito Desierto tiene sus propias piezas. En los talleres se recomienda al final, sin mezclarlo con la venta.</p></div>
+  </div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>2</span></div>
+</section>
+
+<!-- 3 · Talleres -->
+<section class="s">
+  <div class="eti">1 · Talleres 2027</div>
+  <h2>Tres talleres, tres públicos</h2>
+  <p class="bajada">Propuesta para que usted la apruebe. Los nombres y las fechas se pueden cambiar.</p>
+  <div class="grid g3">
+    <div class="card"><span class="tag">Gratis · cada 2 meses</span><h3>«Jueves de Talento»</h3>
+      <ul><li>Para quien busca trabajo o quiere crecer en el suyo</li><li>Jueves 7:00 p. m. por Google Meet, 55 min</li><li>6 al año: 28-ene, 18-mar, 20-may, 22-jul, 23-sep, 18-nov</li><li>Arma la bolsa de talento y abre la puerta al taller pago</li></ul></div>
+    <div class="card"><span class="tag oro">Pago · ₡20.000</span><h3>«Del otro lado del escritorio»</h3>
+      <ul><li>Para quien va a entrevistas y no pasa</li><li>Sábados 17-abr y 16-oct, 4 horas, cupo 20</li><li>Lo que solo usted tiene: 20 años del lado de quien entrevista</li><li>SINPE Móvil o transferencia</li></ul></div>
+    <div class="card"><span class="tag osc">Empresas · por invitación</span><h3>«Contratar sin adivinar»</h3>
+      <ul><li>Para gerencias de RH, dueños y jefaturas</li><li>Desayuno de 3 h: 25-feb, 27-may, 26-ago, 28-oct (tentativo)</li><li>Demostración de Psicoweb: la 1.ª evaluación de cortesía</li><li><b>Es el que vende GTI y Psicoweb</b></li></ul></div>
+  </div>
+  <a class="btn" href="https://rebebcr.com/contenido/reunion-18-dic/taller-1-cuaderno.pdf" target="_blank">Cuaderno del Taller 1</a><a class="btn" href="https://rebebcr.com/contenido/reunion-18-dic/contratar-sin-adivinar-kit.pdf" target="_blank">Kit para empresas</a><a class="btn cl" href="https://docs.google.com/document/d/1ibfxTAb6DPRk1Zgp60mUKeB98e-DwDvEaUtXwZWQ69E/edit" target="_blank">Plan completo</a>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>3</span></div>
+</section>
+
+<!-- 4 · Calendario -->
+<section class="s">
+  <div class="eti">1 · Talleres 2027</div>
+  <h2>El año, mes a mes</h2>
+  <table>
+    <tr><th style="width:110px">Mes</th><th style="width:300px">Tema del contenido</th><th>Eventos</th></tr>
+    <tr><td><b>Enero</b></td><td>Currículum + lanzamiento del libro</td><td>Sáb 16: lanzamiento de Bendito Desierto · Jue 28: taller «Su currículum en 7 segundos»</td></tr>
+    <tr><td><b>Febrero</b></td><td>Buscar trabajo con método</td><td>Jue 25: desayuno de empresas 1</td></tr>
+    <tr><td><b>Marzo</b></td><td>Entrevista y pruebas</td><td>Jue 18: taller «La entrevista y las pruebas»</td></tr>
+    <tr><td><b>Abril</b></td><td>Tiempo y prioridades</td><td>Sáb 17: taller pago 1 (la venta abre el 3)</td></tr>
+    <tr><td><b>Mayo</b></td><td>Hablar claro</td><td>Jue 20: taller «Hablar claro sin pelear» · Jue 27: empresas 2</td></tr>
+    <tr><td><b>Julio</b></td><td>Marca profesional y LinkedIn</td><td>Jue 22: taller «Su marca profesional»</td></tr>
+    <tr><td><b>Agosto</b></td><td>Los primeros 90 días</td><td>Jue 26: empresas 3</td></tr>
+    <tr><td><b>Septiembre</b></td><td>Trabajo en equipo</td><td>Jue 23: taller «Trabajo en equipo de verdad»</td></tr>
+    <tr><td><b>Octubre</b></td><td>Estrés y límites</td><td>Sáb 16: taller pago 2 · Jue 28: empresas 4</td></tr>
+    <tr><td><b>Noviembre</b></td><td>Liderar sin el cargo</td><td>Jue 18: taller «Liderar sin tener el cargo»</td></tr>
+  </table>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Junio y diciembre: solo contenido</span><span>4</span></div>
+</section>
+
+<!-- 5 · Charlas -->
+<section class="s">
+  <img class="foto" src="img/escena-podio.jpg" alt="">
+  <div style="max-width:700px">
+  <div class="eti">2 · Charlas para su marca personal</div>
+  <h2>Un buscador que trabaja <em>todos los días</em></h2>
+  <p class="bajada">Cada mañana a las 7:10 revisa congresos, cámaras, foros de mujeres que lideran y convocatorias de ponentes. Solo deja lo que tiene fuente real.</p>
+  <div class="grid g2" style="margin-bottom:18px">
+    <div class="card"><div class="num">11</div><div class="lab">oportunidades encontradas en los primeros dos días (9 en Costa Rica)</div></div>
+    <div class="card"><div class="num">1 clic</div><div class="lab">«Armar la charla»: arma la propuesta para presentarla a esa organización</div></div>
+  </div>
+  <p style="font-size:15px;line-height:1.5;color:#2B3D57">Ejemplos: Human Capital Trends (DCH Costa Rica) · Congreso y Expo Internacional de RH · Women Economic Forum Costa Rica · Congreso Internacional de Gestión Humana CIGEH 2027.</p>
+  <a class="btn" href="https://rebebcr.com/contenido/oportunidades/" target="_blank">Ver las charlas</a>
+  </div>
+  <div class="pie" style="right:500px"><span><b>Rebe Bustamante</b> · Usted marca cada una: sí, tal vez o no</span><span>5</span></div>
+</section>
+
+<!-- 6 · Medios -->
+<section class="s">
+  <img class="foto" src="img/medios-tv.jpg" alt="">
+  <div style="max-width:700px">
+  <div class="eti">2 · Medios</div>
+  <h2>Radio, televisión <em>y podcasts</em></h2>
+  <p class="bajada">Un segundo buscador encuentra programas donde su historia, el libro y GTI tienen espacio. Para cada uno arma la carta de presentación.</p>
+  <div class="grid g4" style="margin-bottom:16px">
+    <div class="card" style="padding:16px"><div class="num" style="font-size:44px">29</div><div class="lab">medios</div></div>
+    <div class="card" style="padding:16px"><div class="num" style="font-size:44px">7</div><div class="lab">podcasts</div></div>
+    <div class="card" style="padding:16px"><div class="num" style="font-size:44px">6</div><div class="lab">de televisión</div></div>
+    <div class="card" style="padding:16px"><div class="num" style="font-size:44px">6</div><div class="lab">de radio</div></div>
+  </div>
+  <div class="card" style="background:#fff"><h3>3 cartas listas para enviar</h3><p>Sin Filtros (Visible CR) · Buen Día (Teletica) · Giros (Repretel). Falta su visto bueno y el contacto de producción de cada programa.</p></div>
+  <a class="btn" href="https://rebebcr.com/contenido/medios/" target="_blank">Ver los medios</a>
+  </div>
+  <div class="pie" style="right:500px"><span><b>Rebe Bustamante</b> · Se actualiza a las 7:25 a. m.</span><span>6</span></div>
+</section>
+
+<!-- 7 · Contenido mes a mes -->
+<section class="s">
+  <div class="eti">3 · Contenido mes a mes</div>
+  <h2>Cada mes tiene <em>una campaña</em></h2>
+  <p class="bajada">El taller del mes es el objetivo. Todo lo que se publica apunta a que la gente se inscriba, y la pauta se le pone a lo que mejor responde.</p>
+  <table style="margin-bottom:18px">
+    <tr><th style="width:120px">Día</th><th style="width:230px">Formato</th><th>Qué lleva</th></tr>
+    <tr><td><b>Lunes</b></td><td>Carrusel</td><td>El principio del mes aplicado al trabajo, con un ejercicio corto</td></tr>
+    <tr><td><b>Martes</b></td><td>Video de usted a cámara</td><td>El tema del mes en 60 s · en la semana del taller: «este jueves a las 7»</td></tr>
+    <tr><td><b>Miércoles</b></td><td>Carrusel o imagen · GTI</td><td>Caso del equipo: el problema, lo ideal y cómo acompaña GTI</td></tr>
+    <tr><td><b>Jueves</b></td><td>Video con voz en off</td><td>Un caso o una historia con lección</td></tr>
+    <tr><td><b>Viernes</b></td><td>Imagen</td><td>Su agenda: inscripción al taller, taller pago o de empresas</td></tr>
+  </table>
+  <div class="flujo" style="margin-top:0">
+    <div><b>3 semanas antes</b>Contenido del tema</div><i>→</i>
+    <div><b>2 semanas antes</b>Prueba de $20 con 6 a 8 anuncios</div><i>→</i>
+    <div><b>La semana del taller</b>Más presupuesto a la ganadora</div><i>→</i>
+    <div><b>Después</b>Fotos, resultados y el siguiente paso</div>
+  </div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Rebe y GTI, lunes a viernes 7:30 a. m.</span><span>7</span></div>
+</section>
+
+<!-- 8 · Pauta: resultados -->
+<section class="s">
+  <div class="eti">4 · Pauta</div>
+  <h2>Con $20 por prueba, <em>la que gana es usted</em></h2>
+  <p class="bajada">En Facebook hicimos dos pruebas pequeñas con varios anuncios a la vez. Meta le da el presupuesto al que mejor responde.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag">7 al 14 de diciembre · 8 anuncios · $20</span><h3>«Rebe Lanzamiento»</h3>
+      <p>Ganó su publicación «lanzar el corazón», usted en tarima: se llevó $18,35 del presupuesto.</p>
+      <div class="grid g3" style="margin-top:14px;gap:10px">
+        <div><div class="num" style="font-size:40px">7.209</div><div class="lab">personas alcanzadas</div></div>
+        <div><div class="num" style="font-size:40px">752</div><div class="lab">reacciones</div></div>
+        <div><div class="num" style="font-size:40px">668</div><div class="lab">clics, a $0,03 cada uno</div></div>
+      </div>
+      <a class="btn cl" style="margin-top:14px" href="https://fb.me/qEUKxz8hdwR8VIl" target="_blank">Ver el anuncio</a></div>
+    <div class="card"><span class="tag osc">28-oct al 4-nov · 6 anuncios · $20</span><h3>«GTI interacción»</h3>
+      <p>Ganó el video «¿Cómo está realmente la gente detrás de los números?».</p>
+      <div class="grid g3" style="margin-top:14px;gap:10px">
+        <div><div class="num" style="font-size:40px">561</div><div class="lab">me gusta en toda la campaña</div></div>
+        <div><div class="num" style="font-size:40px">685</div><div class="lab">interacciones del ganador</div></div>
+        <div><div class="num" style="font-size:40px">397</div><div class="lab">reproducciones del video</div></div>
+      </div>
+      <a class="btn cl" style="margin-top:14px" href="https://fb.me/2lcmPN2rMzswsNz" target="_blank">Ver el anuncio</a></div>
+  </div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Cifras de Meta Ads al 17-dic-2026</span><span>8</span></div>
+</section>
+
+<!-- 9 · Reels -->
+<section class="s">
+  <div class="eti">4 · Pauta</div>
+  <h2>Por qué los reels <em>no se han podido pautar</em></h2>
+  <p class="bajada">Lo detectamos esta semana, al intentar programar la pauta.</p>
+  <div class="grid g2" style="align-items:start">
+    <div class="alerta"><h3>El problema</h3>
+      <p>Los reels salen etiquetando una <b>página personal</b>. Meta solo deja pagar pauta cuando la que aparece es una <b>página profesional</b>. Por eso a los reels no se les ha podido poner presupuesto, aunque son lo que más vemos funcionar.</p></div>
+    <div class="card"><h3>Lo que proponemos</h3>
+      <ul><li>Que los reels salgan y etiqueten la página profesional «Rebe Bustamante · Conferencista» y su Instagram profesional</li><li>Revisar juntos, en su teléfono, qué cuenta aparece al publicar</li><li>Con eso, los reels entran en las mismas pruebas de $20 que ya funcionan en Facebook</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:18px;background:#fff"><p><b>Lo que ya funciona:</b> en Facebook, las publicaciones normales sí se pautan. Las dos pruebas de la lámina anterior se hicieron así.</p></div>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>9</span></div>
+</section>
+
+<!-- 10 · Lo que necesitamos -->
+<section class="s">
+  <img class="foto" src="img/escena-taller.jpg" alt="" style="width:360px;object-position:88% center">
+  <div style="max-width:780px">
+  <div class="eti">Para avanzar</div>
+  <h2>Lo que necesitamos <em>de usted</em></h2>
+  <ul class="chk" style="margin-top:14px">
+    <li><b>Aprobar los talleres:</b> nombres, fechas y que el gratis sea cada 2 meses</li>
+    <li><b>Cobro del taller pago:</b> número de SINPE o cuenta, a nombre de quién, y si se da factura</li>
+    <li><b>Google Meet:</b> desde qué cuenta se crean (la suya o la de GTI)</li>
+    <li><b>Psicoweb:</b> qué prueba se da de cortesía a las empresas</li>
+    <li><b>Tres o cuatro casos reales</b> (anónimos) para las historias de los talleres</li>
+    <li><b>Medios:</b> su visto bueno a las 3 cartas y, si los tiene, contactos de producción</li>
+    <li><b>Página profesional:</b> corregir la cuenta que etiquetan los reels</li>
+    <li><b>Presupuesto de pauta</b> por mes para las campañas de cada taller</li>
+  </ul>
+  </div>
+  <div class="pie" style="right:430px"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>10</span></div>
+</section>
+
+<!-- 11 · Enlaces -->
+<section class="s">
+  <div class="eti">Para revisar con calma</div>
+  <h2>Todos los enlaces</h2>
+  <ul class="links" style="margin-top:16px">
+    <li><a href="https://rebebcr.com/contenido/oportunidades/" target="_blank">Buscador de charlas y congresos</a><span>rebebcr.com/contenido/oportunidades</span></li>
+    <li><a href="https://rebebcr.com/contenido/medios/" target="_blank">Buscador de medios: radio, TV y podcasts</a><span>rebebcr.com/contenido/medios</span></li>
+    <li><a href="https://rebebcr.com/contenido/reunion-18-dic/taller-1-cuaderno.pdf" target="_blank">Cuaderno del Taller 1 «Su currículum en 7 segundos»</a><span>PDF · borrador</span></li>
+    <li><a href="https://rebebcr.com/contenido/reunion-18-dic/contratar-sin-adivinar-kit.pdf" target="_blank">Kit para empresas «Contratar sin adivinar»</a><span>PDF · borrador</span></li>
+    <li><a href="https://docs.google.com/document/d/1ibfxTAb6DPRk1Zgp60mUKeB98e-DwDvEaUtXwZWQ69E/edit" target="_blank">Plan 2027 completo: talleres y contenido</a><span>Google Docs</span></li>
+    <li><a href="https://fb.me/qEUKxz8hdwR8VIl" target="_blank">Anuncio ganador: «lanzar el corazón»</a><span>Facebook</span></li>
+    <li><a href="https://fb.me/2lcmPN2rMzswsNz" target="_blank">Anuncio ganador de GTI: «la gente detrás de los números»</a><span>Facebook</span></li>
+    <li><a href="https://rebebcr.com/lanzamiento/" target="_blank">Reservas del lanzamiento, 16 de enero</a><span>rebebcr.com/lanzamiento</span></li>
+  </ul>
+  <div class="pie"><span><b>Rebe Bustamante</b> · Reunión 18-dic-2026</span><span>11</span></div>
+</section>
+
+</div>
+<div class="nav" id="nav"><button id="ant" aria-label="Anterior">‹</button><span id="cont">Presentar (P)</span><button id="sig" aria-label="Siguiente">›</button></div>
+<script>
+const S=[...document.querySelectorAll('.s')];let i=0;
+function ajustar(){if(!document.body.classList.contains('pres')){lectura();return}const k=Math.min(innerWidth/1280,innerHeight/720);S.forEach(s=>{s.style.transform='scale('+k+')';s.style.marginBottom=''})}
+function ver(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,j)=>s.classList.toggle('on',j===i));document.getElementById('cont').textContent=(i+1)+' / '+S.length;ajustar()}
+function presentar(on){document.body.classList.toggle('pres',on);if(on)ver(i);else{document.getElementById('cont').textContent='Presentar (P)';ajustar()}}
+document.getElementById('cont').onclick=()=>presentar(!document.body.classList.contains('pres'));
+document.getElementById('sig').onclick=()=>{if(!document.body.classList.contains('pres'))presentar(true);else ver(i+1)};
+document.getElementById('ant').onclick=()=>{if(!document.body.classList.contains('pres'))presentar(true);else ver(i-1)};
+addEventListener('keydown',e=>{const p=document.body.classList.contains('pres');
+  if(e.key==='p'||e.key==='P'){presentar(!p);return}
+  if(!p)return;if(['ArrowRight','PageDown',' '].includes(e.key)){ver(i+1);e.preventDefault()}if(['ArrowLeft','PageUp'].includes(e.key))ver(i-1);if(e.key==='Escape')presentar(false)});
+addEventListener('resize',ajustar);
+/* En pantallas angostas, la vista de lectura se achica para caber */
+function lectura(){if(document.body.classList.contains('pres'))return;const k=Math.min(1,(innerWidth-24)/1280);S.forEach(s=>{s.style.transform=k<1?'scale('+k+')':'';s.style.marginBottom=k<1?(-(720*(1-k)))+'px':''})}
+addEventListener('resize',lectura);lectura();
+</script>
+</body>
+</html>
